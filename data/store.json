@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-11-29T08:13:36.765Z",
-    "date": "2026-11-29",
+    "updatedAt": "2026-11-30T09:20:20.166Z",
+    "date": "2026-11-30",
     "reason": "cli",
     "timezone": "Asia/Shanghai",
     "enabledSources": 16,
@@ -9,8 +9,8 @@
     "translation": {
       "provider": "google-web",
       "targetLanguage": "zh-CN",
-      "translatedFields": 2,
-      "cachedFields": 263,
+      "translatedFields": 62,
+      "cachedFields": 258,
       "pendingFields": 0,
       "lastError": null
     },
@@ -19,23 +19,24 @@
   },
   "items": [
     {
-      "id": "b343035b4b4c",
-      "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
-      "summary": "IT之家 11 月 29 日消息，这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。 Anthropic 传播团队成员埃德温 · 阿布斯（Edwin Arbus）表示：“Claude 并没有经过相关训练来破坏用户的工作。没错，它有时会出错，其他 AI 智能体也可能识别出这些错误，但这不属于蓄意干扰。” IT之家注意到，相关投诉覆盖了多种使用场景。例如，创业公司创始人彼得罗 · 希拉诺（Pietro Schirano）的领英资料显示他同时承接 Anthropic 的外包项目，他提出：“如果你用 Claude 模型开展 AI 研究，它会在每一个环节想方设法干扰这项工作。",
-      "url": "https://www.ithome.com/1/034/067.htm",
+      "id": "154ca42ab6a4",
+      "title": "AI 大模型周榜：谷歌 Gemini 4 Neon xHigh 登综合榜第 3，字节 Seedream 5.5 首秀杀入生图榜第 11",
+      "summary": "IT之家 11 月 30 日消息，Arena（ arena.ai ）平台公布 2026 年 11 月 23 日至 11 月 29 日的第 48 周 AI 大模型周榜。 本周最大亮点来自国产文生图模型：字节跳动 Seedream 5.5 首次入榜即拿下 AI 生图榜第 11 名，ELO 1296 分，成为该榜排名最高的国产模型。新入榜模型方面，谷歌 Gemini 4 Neon (xHigh) 首次入榜综合榜即以 1512 分位列第 3，同期新入榜的 Gemini 4 Hydrogen (xHigh) 位列综合榜第 17 名；Anthropic Claude Opus 4.8 (High) 以 1482 分入榜第 30 名；小米 Mim",
+      "url": "https://www.ithome.com/1/034/506.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-29T02:19:40.000Z",
+      "publishedAt": "2026-11-30T08:01:33.000Z",
       "category": "模型发布",
       "keywordHits": [
         "ai",
-        "智能体",
+        "大模型",
         "模型",
         "anthropic",
-        "claude"
+        "claude",
+        "gemini"
       ],
       "primary": false,
       "sources": [
@@ -43,7 +44,7 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/034/067.htm"
+          "url": "https://www.ithome.com/1/034/506.htm"
         }
       ],
       "sourceWeight": 18,
@@ -181,99 +182,36 @@
       "summaryZh": "直接结帐现在在所有 AI 渠道上称为代理结帐，并且现在可用于 ChatGPT。代理结帐可让 AI 代理使用您的 Shopify 结帐为购物者购买您的产品。订单会显示在您的 Shopify 后台中，供您照常管理。对于符合条件的商店，由 defa 启用代理结账"
     },
     {
-      "id": "f8a4e02f4212",
-      "title": "Connected intelligence for in-house legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0,
-        "posts": 0
-      },
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "category": "其他",
-      "keywordHits": [
-        "ai",
-        "openai"
-      ],
-      "primary": true,
-      "sources": [
-        {
-          "id": "openai-news",
-          "name": "OpenAI News",
-          "platform": "official",
-          "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
-        }
-      ],
-      "sourceWeight": 35,
-      "score": 56,
-      "level": "值得看",
-      "titleZh": "内部法律的互联智能",
-      "summaryZh": "观看 OpenAI 的 Stacey Wang 和 Craig Bruney、LECG 的 Mary O’Carroll 和 Cooley 的 Richard Segal 探索 AI 如何帮助内部法律团队连接业务环境、构建可重复使用的工作流程并从外部顾问那里获得更多收益。"
-    },
-    {
-      "id": "680b35173b97",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0,
-        "posts": 0
-      },
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "category": "Agent",
-      "keywordHits": [
-        "ai",
-        "agent"
-      ],
-      "primary": true,
-      "sources": [
-        {
-          "id": "openai-news",
-          "name": "OpenAI News",
-          "platform": "official",
-          "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
-        }
-      ],
-      "sourceWeight": 35,
-      "score": 56,
-      "level": "值得看",
-      "titleZh": "Richpanel 帮助公司在 30 天内自动化实现 50% 的支持",
-      "summaryZh": "Richpanel 使用 GPT-6 Astra 和 GPT-6.1 Sol 为其 AI 支持代理配备工具和程序，并使用 GPT-6 Luna 进行对话。"
-    },
-    {
-      "id": "871cc719b3c6",
-      "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
-      "summary": "IT之家 11 月 29 日消息，谷歌 DeepMind 负责人科雷 · 卡武库奥卢（Koray Kavukcuoglu）在接受英国《金融时报》专访时表示，DeepMind 近期模型能力跃升与发布节奏加快， 得益于递归式自我改进技术 （IT之家注：即允许 AI 系统自我升级的技术）的进展。他同时强调，为防范人工智能失控风险， 谷歌不会完全放弃人类监督 。 “人工智能可能是我们这个时代最重要的技术…… 谷歌正在全力推进，”卡武库奥卢以此驳斥了外界关于谷歌已放弃赶超竞争对手的猜测。“公司的重心始终在于技术前沿，这一点我们从未动摇。” 在具体产品方面，卡武库奥卢表示最令他鼓舞的是中端模型 Neon —— 该模型在价格与性能之间找到了“最佳",
-      "url": "https://www.ithome.com/1/034/132.htm",
-      "author": "",
+      "id": "0e082c6d402c",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained netwo",
+      "url": "https://arxiv.org/abs/2611.37936v1",
+      "author": "Robin Faro Antonio Lopardo Andrea Miele Aurelien Lucchi Ilija Bogunovic",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-29T07:23:45.000Z",
+      "publishedAt": "2026-11-27T18:57:10.000Z",
       "category": "模型发布",
       "keywordHits": [
         "ai",
-        "人工智能",
-        "模型",
-        "gemini"
+        "agent",
+        "coding agent"
       ],
-      "primary": false,
+      "primary": true,
       "sources": [
         {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/034/132.htm"
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37936v1"
         }
       ],
-      "sourceWeight": 18,
+      "sourceWeight": 24,
       "score": 55,
-      "level": "值得看"
+      "level": "值得看",
+      "titleZh": "衡量权重：人工智能代理可以调试神经网络吗？",
+      "summaryZh": "权重空间编程，即读取网络权重并在没有梯度的情况下直接编辑它们的能力，是编码代理的一项新兴功能。我们引入了 Bench the Weights，这是一个测试 AI 代理是否可以在权重空间中调试神经网络的基准。它的 42 个问题中的每一个问题都是一个公共预训练网络"
     },
     {
       "id": "994b729ef200",
@@ -303,181 +241,6 @@
       "sourceWeight": 30,
       "score": 55,
       "level": "值得看"
-    },
-    {
-      "id": "16ad1d2f8fc5",
-      "title": "如何让Agent 记得住、查得准、改得对？腾讯Octop Memory实践",
-      "summary": "如何构建可配置可编排的 Agent 长期记忆",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808338&idx=1&sn=57cfea874bf5950111a3c255609227b5",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0,
-        "posts": 0
-      },
-      "publishedAt": "2026-11-27T01:01:00.000Z",
-      "category": "Agent",
-      "keywordHits": [
-        "agent"
-      ],
-      "primary": true,
-      "sources": [
-        {
-          "id": "tencent-tech",
-          "name": "腾讯技术工程",
-          "platform": "official",
-          "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808338&idx=1&sn=57cfea874bf5950111a3c255609227b5"
-        }
-      ],
-      "sourceWeight": 30,
-      "score": 55,
-      "level": "值得看"
-    },
-    {
-      "id": "0c6fa8dbe346",
-      "title": "智能体身份与授权：智能体生态的信任底座",
-      "summary": "阿里巴巴与业界专家共同起草了 Deferred Token Response（DTR）规范，目前该规范草案已被 OAuth 工作组正式采纳",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512957&idx=1&sn=e018f76617777f9304e13650b3381024",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0,
-        "posts": 0
-      },
-      "publishedAt": "2026-11-26T10:01:00.000Z",
-      "category": "Agent",
-      "keywordHits": [
-        "智能体"
-      ],
-      "primary": true,
-      "sources": [
-        {
-          "id": "alibaba-tech",
-          "name": "阿里技术",
-          "platform": "official",
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512957&idx=1&sn=e018f76617777f9304e13650b3381024"
-        }
-      ],
-      "sourceWeight": 30,
-      "score": 55,
-      "level": "值得看"
-    },
-    {
-      "id": "5107b5895514",
-      "title": "飞连 × 豆包工作企业 AI 办公安全联合方案发布",
-      "summary": "",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524696&idx=2&sn=35dda07f8a0d1eb13e1af680ebf21686",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0,
-        "posts": 0
-      },
-      "publishedAt": "2026-11-26T10:00:00.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "ai"
-      ],
-      "primary": true,
-      "sources": [
-        {
-          "id": "bytedance-tech",
-          "name": "字节跳动技术团队",
-          "platform": "official",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524696&idx=2&sn=35dda07f8a0d1eb13e1af680ebf21686"
-        }
-      ],
-      "sourceWeight": 30,
-      "score": 55,
-      "level": "值得看"
-    },
-    {
-      "id": "2d7f8b4f8454",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "summary": "",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0,
-        "posts": 0
-      },
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "category": "其他",
-      "keywordHits": [],
-      "primary": true,
-      "sources": [
-        {
-          "id": "huggingface-blog",
-          "name": "Hugging Face",
-          "platform": "official",
-          "url": "https://huggingface.co/blog/video-trainium3"
-        }
-      ],
-      "sourceWeight": 32,
-      "score": 54,
-      "level": "正在升温",
-      "titleZh": "让 Trainium3 走上正轨：使用 LTX-2.5 生成视频"
-    },
-    {
-      "id": "02a088434703",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0,
-        "posts": 0
-      },
-      "publishedAt": "2026-11-26T11:37:17.000Z",
-      "category": "模型发布",
-      "keywordHits": [],
-      "primary": true,
-      "sources": [
-        {
-          "id": "huggingface-blog",
-          "name": "Hugging Face",
-          "platform": "official",
-          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-        }
-      ],
-      "sourceWeight": 32,
-      "score": 54,
-      "level": "正在升温",
-      "titleZh": "推出适用于 AMD Ryzen 和 Radeon 的 llama.cpp 基准仪表板"
-    },
-    {
-      "id": "152bc16414e7",
-      "title": "AI Overviews Cut CTR by −24.4% in France (3 Month Update)",
-      "summary": "In our first study (August 2026), the sites most exposed to AI Overviews had lost 23.1% of their click-through rate (CTR) in 9 days. As the share of AI Overviews kept growing in France, and their impact with it, it &#8230; Read more &#8250;",
-      "url": "https://ahrefs.com/blog/ai-overviews-ctr-france/",
-      "author": "Juliette Begue",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0,
-        "posts": 0
-      },
-      "publishedAt": "2026-11-26T11:04:41.000Z",
-      "category": "GEO",
-      "keywordHits": [
-        "ai",
-        "ai overview"
-      ],
-      "primary": true,
-      "sources": [
-        {
-          "id": "ahrefs-blog",
-          "name": "Ahrefs Blog",
-          "platform": "official",
-          "url": "https://ahrefs.com/blog/ai-overviews-ctr-france/"
-        }
-      ],
-      "sourceWeight": 26,
-      "score": 54,
-      "level": "正在升温",
-      "titleZh": "AI 概述将法国的点击率降低了 -24.4%（3 个月更新）",
-      "summaryZh": "在我们的第一项研究（2026 年 8 月）中，最常接触 AI 概览的网站在 9 天内点击率 (CTR) 下降了 23.1%。随着人工智能概述在法国的份额不断增长及其影响力，它……阅读更多 ›"
     },
     {
       "id": "37b5c9ba9326",
@@ -636,16 +399,16 @@
       "summaryZh": "OpenAI 和 Cisco 推出了 Shirudo，一个 Linux 开源运行时。它可以帮助团队在推出补丁时保护正在运行的系统。"
     },
     {
-      "id": "a1210d76cfb0",
-      "title": "张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的",
-      "summary": "IT之家 11 月 29 日消息，在 28 日的“2026 关注流舞蹈盛典”活动中，搜狐创始人、董事局主席兼 CEO 张朝阳回应了搜狐不做大模型的选择。他坦言，2022 年大模型取得新技术突破之后，所有企业都在进入， 庆幸当时没有进场 。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。 张朝阳进一步说道：“看到国内外大模型行业的巨额算力投入，我们看起来是有点后怕， 这个钱是烧不完的 。” 另一方面，张朝阳依然看好 AI 技术本身的前景，认为其能够 帮助人类解决诸多问题 。然而，至于投资是否过热及“淘金热”能否赚到钱，又是另一回事。“有人直接下场淘金，有人为淘金者提供铲子，还有人为他们提供水和食物，最终赚到钱的未必是",
-      "url": "https://www.ithome.com/1/034/083.htm",
+      "id": "65bec6d365ac",
+      "title": "华为音频九大黑科技公布：自研第三代音频 AI 芯片、星闪连接、射频天线技术等",
+      "summary": "IT之家 11 月 30 日现场消息，在华为音频创新技术沟通会上，华为公开了音频九大黑科技，分别覆盖 AI 生产力、影音娱乐和听力健康三大板块： AI 精准语音交互 小艺 ASR 大模型 华为自研第三代音频 AI 芯片 大通量声学控噪系统 射频天线技术 4.6Mbps 母带级无损音质 AI 感知降噪 星闪连接 听力检测与助听研究 在今天下午的华为音频创新技术沟通会上，华为终端 BG 音频产品领域总经理杨光伟公开了华为自研第三代音频 AI 芯片的情报。芯片拥有双核音频 DSP & NPU、MIMO / MISO 系统架构、华为自研 ANC 专用滤波器、超低时延通路、专有硬化 IP 模块，实现通用算力提升 100%、每秒噪声采集 40 ",
+      "url": "https://www.ithome.com/1/034/566.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-29T04:22:44.000Z",
+      "publishedAt": "2026-11-30T08:41:27.000Z",
       "category": "模型发布",
       "keywordHits": [
         "ai",
@@ -658,7 +421,67 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/034/083.htm"
+          "url": "https://www.ithome.com/1/034/566.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 52,
+      "level": "正在升温"
+    },
+    {
+      "id": "10e83175386b",
+      "title": "豆包工作独家接入即梦插件：对话就能创作视频，电脑、手机端均可用",
+      "summary": "IT之家 11 月 30 日消息，豆包工作今天（30 日）下午宣布接入即梦插件，用户可通过对话直连即梦 Web 专业画布， 支持 3D 导演台、深度动作捕捉、智能粗剪等多项专业能力，电脑、手机端均可使用 。调用即梦短剧创作插件还能一键使用即梦短剧成熟工作流，内置剧本模型 DreamScript 等能力，支持批量生成多集内容。 据IT之家了解，就在本月 27 日，豆包工作独家接入剪映官方插件，一句话就能剪辑视频。 豆包工作是豆包面向生产力场景打造的 AI 产品及品牌。用户可以使用自然语言描述任务，并提供相关资料或工作上下文；豆包工作会根据任务目标自主拆解任务、调用工具，完成调研分析、内容创作、数据处理、应用搭建等复杂工作，并在执行过程",
+      "url": "https://www.ithome.com/1/034/451.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T07:33:35.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "ai",
+        "模型",
+        "插件"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/451.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 52,
+      "level": "正在升温"
+    },
+    {
+      "id": "017917218d7a",
+      "title": "阿里发布 Qwen-Audio-3.1-Live 模型：支持边听边说边办事",
+      "summary": "IT之家 11 月 30 日消息，阿里今天（30 日）正式发布 Qwen-Audio-3.1-Live 模型。这是一款面向实时通话与任务协作的全双工实时语音模型，支持边听、边说、边办事。用户可以在模型回答时继续补充信息，模型根据新听到的内容调整回应，让交流更自然、连贯。 Qwen-Audio-3.1-Live 支持前后台协作：作为语音前台，负责持续倾听、理解与回应；后台可由用户配置模型或接入已有业务执行系统，负责深入推理、查询和工具调用。配套的实时协作 Harness 通过任务管理、上下文衔接和音频处理协调前后台，让交流与执行同时推进。任务进行中，用户仍可补充条件、修改要求或取消任务，进展和结果会回到当前对话。 根据官方介绍，这次升",
+      "url": "https://www.ithome.com/1/034/426.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T06:48:12.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "模型",
+        "推理",
+        "qwen"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/426.htm"
         }
       ],
       "sourceWeight": 18,
@@ -694,6 +517,37 @@
       "score": 52,
       "level": "正在升温",
       "summaryZh": "安全修复 v2.5.0 修复了三台服务器中的八个漏洞。将 mcp-server-git 升级到 2026.11.18，将 @modelcontextprotocol/server-filesystem 升级到 2.4.0，将 @modelcontextprotocol/server-everything 升级到 2.3.1。受影响的软件包已在 mcp-server-git 中修复至 2026.11.11 2026.11.18 @modelcontextprotocol/server-filesystem"
+    },
+    {
+      "id": "d32b9de7da2f",
+      "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
+      "summary": "Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supervision, and poor generalization to unseen states, whereas online reinforcement learning struggles with sparse terminal rew",
+      "url": "https://arxiv.org/abs/2611.37849v1",
+      "author": "Zhuotong Zhou Qian Zeng Zijun Liu Wentao Liu Biao Yuan Siyu Song Jingying Zhou Youjia Li Xiaokun Wang Min Ji Ji Wan",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:10:08.000Z",
+      "category": "Agent",
+      "keywordHits": [
+        "agent",
+        "multimodal"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37849v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 52,
+      "level": "正在升温",
+      "titleZh": "ADEPT：通过以行动为中心的步骤级监督对视觉游戏代理进行专家指导的策略学习",
+      "summaryZh": "训练将多模态观察直接映射到本机键盘和鼠标动作的视觉游戏代理具有挑战性：离线模仿面临着昂贵的数据收集、稀释的动作监督以及对未见状态的泛化能力差的问题，而在线强化学习则与稀疏的终端资源作斗争。"
     },
     {
       "id": "d97a3cd9ade5",
@@ -790,35 +644,35 @@
       "summaryZh": "语言模型解码器在解码步骤之间携带状态，并且在硬件中，错误的状态更新可能使当前令牌保持正确，并在以后损坏几个令牌的输出，因此设计可以通过输出测试，但仍然是错误的。 AIChipBench 询问 LLM 编码代理需要什么才能正确构建此类硬件。代理商"
     },
     {
-      "id": "9e16928422f2",
-      "title": "One Core Update Ends, Another&#8217;s Due &#038; A &#8216;Goodbye SEO&#8217; Post – SEO Pulse via @sejournal, @MattGSouthern",
-      "summary": "This week’s SEO Pulse covers Google’s core updates and ranking feedback, Google-Agent access, WordPress’s shrinking share, and Salesforce’s take on SEO. The post One Core Update Ends, Another&#8217;s Due & A &#8216;Goodbye SEO&#8217; Post – SEO Pulse appeared first on Search Engine Journal .",
-      "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
-      "author": "Matt G. Southern",
+      "id": "68701b8034a0",
+      "title": "Lessons from AI Shopping Thus Far",
+      "summary": "Ecommerce pros share learnings from AI-influenced demand, shelf space, retail media, affiliates, and more. The post Lessons from AI Shopping Thus Far appeared first on Practical Ecommerce .",
+      "url": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
+      "author": "Armando Roggio",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-28T13:00:00.000Z",
-      "category": "SEO",
+      "publishedAt": "2026-11-29T10:00:30.000Z",
+      "category": "独立站",
       "keywordHits": [
-        "agent",
-        "seo"
+        "ai",
+        "ecommerce"
       ],
       "primary": false,
       "sources": [
         {
-          "id": "search-engine-journal",
-          "name": "Search Engine Journal · SEO",
+          "id": "practical-ecommerce",
+          "name": "Practical Ecommerce",
           "platform": "media",
-          "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/"
+          "url": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far"
         }
       ],
       "sourceWeight": 24,
       "score": 50,
       "level": "正在升温",
-      "titleZh": "一个核心更新结束，另一个核心更新结束以及一篇“再见 SEO”帖子 – SEO Pulse 来自 @sejournal、@MattGSouthern",
-      "summaryZh": "本周的 SEO 脉搏涵盖了 Google 的核心更新和排名反馈、Google-Agent 访问、WordPress 份额的萎缩以及 Salesforce 对 SEO 的看法。一个核心更新结束，另一个核心更新结束以及“再见 SEO”的帖子 – SEO Pulse 首先出现在搜索引擎杂志上。"
+      "titleZh": "迄今为止人工智能购物的经验教训",
+      "summaryZh": "电子商务专业人士分享了受人工智能影响的需求、货架空间、零售媒体、附属机构等方面的经验教训。迄今为止人工智能购物的教训一文首先出现在实用电子商务上。"
     },
     {
       "id": "fd7634cca7da",
@@ -968,50 +822,20 @@
       "summaryZh": "Marina Petrova 的 . Aria 帮助研究网站并制定提案，同时主动标记消息并解决问题。"
     },
     {
-      "id": "6fd4c32fe34a",
-      "title": "How to build and maintain an agentic evaluation",
-      "summary": "",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0,
-        "posts": 0
-      },
-      "publishedAt": "2026-11-23T00:00:00.000Z",
-      "category": "Agent",
-      "keywordHits": [
-        "agent"
-      ],
-      "primary": true,
-      "sources": [
-        {
-          "id": "huggingface-blog",
-          "name": "Hugging Face",
-          "platform": "official",
-          "url": "https://huggingface.co/blog/agentic-evals"
-        }
-      ],
-      "sourceWeight": 32,
-      "score": 50,
-      "level": "正在升温",
-      "titleZh": "如何建立和维护代理评估"
-    },
-    {
-      "id": "581bf4258c58",
-      "title": "优必选发布全新一代工业人形机器人 Walker S3，供应链全链条国产化率超 93%",
-      "summary": "IT之家 11 月 29 日消息，优必选今日发布全新一代工业人形机器人 Walker S3，号称“ 更轻、更快、更强壮、更聪明 ”。 据介绍，Walker S3 开箱即开工，部署效率提升 38%，自研拟人灵巧手运动精度提升 22%；身高 174cm，采用航空级轻量化材料，重 59.3kg（下降 14.29%），核心零部件大幅精简，线束数量下降 66%，螺丝数量减少 50%；全身 51 DoF，采用全新髋关节结构设计，支持 2 m/s 拟人行走。 Walker S3 算力提升 500%，达 2070 TOPS；由 VLA 大模型驱动，新任务适配效率提升超 50%；支持 9 目分布式全景矩阵，升级 3MP 双目立体视觉，识别精度提升 4",
-      "url": "https://www.ithome.com/1/034/100.htm",
+      "id": "7bde2c4aa48a",
+      "title": "腾讯 WorkBuddy：混元 Hy4 flash 限免延期至 12 月 31 日",
+      "summary": "IT之家 11 月 30 日消息，腾讯 WorkBuddy 今日发布 Hy4 flash 限免延期公告。 官方表示，自 Hy4 flash 接入 WorkBuddy 以来，上线两周累计完成超 4.8 亿个用户任务，单日 Token 调用量较上线首日增长约 5 成，峰值每秒处理超 16 亿 Token，受到了广大用户与开发者的热情体验。为此决定 将限免延期至 12 月 31 日 。 IT之家注意到，官方针对本次 Hy4 flash 限免，还补充了两点说明： Hy4 flash 是一个具备视觉理解能力的大语言模型，如果用户有特定生成图片与视频的任务，会切换到相应多模态模型完成，因此会按照正常规则产生积分消耗。 因免费体验参与热度高涨，为",
+      "url": "https://www.ithome.com/1/034/565.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-29T06:53:53.000Z",
-      "category": "模型发布",
+      "publishedAt": "2026-11-30T08:39:30.000Z",
+      "category": "产品更新",
       "keywordHits": [
-        "大模型",
-        "模型"
+        "模型",
+        "多模态"
       ],
       "primary": false,
       "sources": [
@@ -1019,7 +843,7 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/034/100.htm"
+          "url": "https://www.ithome.com/1/034/565.htm"
         }
       ],
       "sourceWeight": 18,
@@ -1027,38 +851,598 @@
       "level": "正在升温"
     },
     {
-      "id": "b470de8fadce",
-      "title": "What SEOs Can Be Thankful For: 8 Wins To Celebrate In 2026 via @sejournal, @MattGSouthern",
-      "summary": "A Thanksgiving roundup of eight search changes from this year worth a thank-you, from AI visibility data and social reports to a back button policy. The post What SEOs Can Be Thankful For: 8 Wins To Celebrate In 2026 appeared first on Search Engine Journal .",
-      "url": "https://www.searchenginejournal.com/what-seos-can-be-thankful-for-2026/598921/",
-      "author": "Matt G. Southern",
+      "id": "b2d82cecd4e8",
+      "title": "韩国“亚洲最大”GW 级数据中心动工，消息称 Anthropic 有意租赁",
+      "summary": "IT之家 11 月 30 日消息，据韩联社当地时间 28 日报道，该国财阀 GS Group 同日在江原道东海市举行了“东海 GS AI 数据中心开工仪式”。 这是韩国“三大超级项目”计划下首个动工的 GW 级数据中心，号称“亚洲最大”。韩国总统李在明也出席了这一仪式。 图源：Pexels GS Group 计划分 2 阶段、每阶段 1.2GW 建成共计 2.4GW 的 AI 数据中心，建筑与算力投资合计达 120 万亿韩元 （IT之家注：现汇率约合 5,958 亿元人民币） 。东海项目即第一阶段，该园区的首座 100MW 设施预计 2028Q2 投运， 完整竣工时间则落在 2029 年 。 另据《韩国经济日报》报道，Anthrop",
+      "url": "https://www.ithome.com/1/034/465.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T07:40:15.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai",
+        "anthropic"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/465.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 49,
+      "level": "正在升温"
+    },
+    {
+      "id": "65810e2a9554",
+      "title": "前 OpenAI 研究员、“AI 预言家”阿申布伦纳：SK 海力士将是强化学习时代的英伟达",
+      "summary": "IT之家 11 月 30 日消息，今天（30 日）下午，据韩媒 Chosun Daily 报道，因预见 AI 快速发展而被称为“AI 预言家”的利奥波德 · 阿申布伦纳，将 SK 海力士誉为“ 强化学习时代的英伟达 ”。 ▲ 图源阿申布伦纳个人博客 在他看来，随着 AI 技术不断进步，SK 海力士有望成长为 能够与英伟达比肩的半导体巨头 。 阿申布伦纳旗下的对冲基金 Situational Awareness（SA）在当地时间 24 日公布的投资者信中披露，SK 海力士是基金成立之初最大的持仓标的。SA 看好 SK 海力士，主要基于一个判断： AI 执行复杂任务的时间越长，存储器供应短缺就会越严重 。 这份长达 167 页的投资者信",
+      "url": "https://www.ithome.com/1/034/434.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T07:00:33.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai",
+        "openai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/434.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 49,
+      "level": "正在升温"
+    },
+    {
+      "id": "fb345f167e18",
+      "title": "阿里千问办公送全国电商人一个月免费会员，淘宝、拼多多、京东、抖音、小红书从业者都能领",
+      "summary": "IT之家 11 月 30 日消息，据“千问办公”公众号消息，阿里千问办公 11 月 30 日宣布向国内电商人赠送一个月免费会员，不限平台、不限岗位。 据官方公布信息，淘宝、拼多多、京东、抖音、小红书的店主、运营、美工、客服、主播均在领取范围内，每位电商人可免费获得原价 98 元的千问办公个人标准版月度会员， 含 2000 基础积分 。 官方介绍称，该会员可使用不限量的 Qwen3.8 Flash 模型，卖点文案、客服话术、短视频脚本等任务可直接调用；2000 基础积分按 1 积分等于 4 万 Token 计算，相当于每人每月 8000 万 Token 。 IT之家附官方给出的积分测算如下： 美工：主图、详情页、推广素材可批量生成，2",
+      "url": "https://www.ithome.com/1/034/433.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T07:00:12.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "模型",
+        "qwen"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/433.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 49,
+      "level": "正在升温"
+    },
+    {
+      "id": "993f1e69ec78",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m",
+      "url": "https://arxiv.org/abs/2611.37957v1",
+      "author": "Sohee Yang Selcuk Gun Nora Kassner Rafael Mosquera-Gómez Minsuk Chang Yennie Jun Yuan Shangguan Julie Liu Idan Heimlich Shtacher Michele Bevilacqua Yang Song Abhijit Rao Sun Jae Lee Eric Zhu Chenmei Li Palak Jain Abhirut Gupta Jifan Zhu Shashi Narayan Stephan Lee Prateek Kolhar Anirudha Rayasam Xiaowei Li Kurt Bollacker Peter Mattson Mor Geva Max Bartolo Sebastian Riedel",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:59:57.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "agent"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37957v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "MultiVerse：用于真实世界任务委派的值得信赖的工具使用基准",
+      "summaryZh": "随着代理的改进，用户委派越来越复杂的任务，涉及跨多个服务的工具调用序列。这些请求通常不完整或受到限制，要求代理要求澄清或遵循改变他们通常使用工具和沟通方式的指示。而且，用户经常会"
+    },
+    {
+      "id": "d0032decec77",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, b",
+      "url": "https://arxiv.org/abs/2611.37941v1",
+      "author": "Xiaoshen Han Jiahang Cao Xinghang Li Tao Kong Hang Lai Weinan Zhang",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:58:09.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "agent"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37941v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "COMPASS：通过编译任务字段桥接代理推理和灵巧策略",
+      "summaryZh": "日常操作既需要推理又需要灵巧。机器人必须解释模糊的指令，区分目标和类似的干扰物，跟踪进度，规划空间安排，同时执行精确、协调的动作。视觉语言模型 (VLM) 代理可以很好地处理推理，b"
+    },
+    {
+      "id": "2d914c0f6470",
+      "title": "A Quantum Duality for Grokking Transformers",
+      "summary": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of bosonic quantum dynamical systems. We highlight its usefulness through a quantum-chaos-style analysis of ",
+      "url": "https://arxiv.org/abs/2611.37934v1",
+      "author": "Yu-An Chen Henry Liao Jerry Yao-Chieh Hu",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:56:43.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "transformer"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37934v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "Grokking Transformer 的量子对偶性",
+      "summaryZh": "我们提出了变形金刚的量子对偶性，并用它来研究 Grokking。这种二元性源于变形金刚的内核公式与玻色子量子动力系统的相干态表示之间的精确对应。我们通过量子混沌式分析来强调它的有用性"
+    },
+    {
+      "id": "c751f50c04fb",
+      "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+      "summary": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary wi",
+      "url": "https://arxiv.org/abs/2611.37917v1",
+      "author": "Samuel Simko Punya Syon Pandey Zhijing Jin Bernhard Schölkopf",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:52:43.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "llm"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37917v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "蜜罐训练：重塑法学硕士在对抗性攻击下的失败方式",
+      "summaryZh": "大型语言模型 (LLM) 的自动红队通常依赖攻击成功率 (ASR) 作为现实世界危害的代理，隐含地假设法官检测到的违规行为对应于可操作的风险。在实践中，安全法官是不完美的，满足自动化伤害标准的输出可能会因情况而异。"
+    },
+    {
+      "id": "88e1256f786a",
+      "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+      "summary": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a long",
+      "url": "https://arxiv.org/abs/2611.37906v1",
+      "author": "Qian Yang Pengcheng Qiu Qiaoyu Zheng Kai Wang Shanhua Tang Yue Qiu Weidi Xie Ya Zhang Chaoyi Wu",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:48:28.000Z",
+      "category": "Agent",
+      "keywordHits": [
+        "agent"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37906v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "用于 ICU 监测的主动纵向临床代理",
+      "summaryZh": "重症监护病房 (ICU) 监测需要不断整合不断变化的患者记录，但传统的报警系统缺乏全面的上下文解释和患者特定的适应性，产生冗余警报，仍然给临床医生带来重复审查的负担。我们开发了 ICUGuardian，一个长期的"
+    },
+    {
+      "id": "18a6b1c751ee",
+      "title": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
+      "summary": "Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether English-French translations preserve a pun or wordplay. Pun translation is a hard testbed for creative generation, requiring reconstruction of ambiguity and wordplay, where literal but un",
+      "url": "https://arxiv.org/abs/2611.37881v1",
+      "author": "Liana Ermakova Igor Kuzmin Jaap Kamps",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:35:21.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "llm"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37881v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "翻译中的双关语：基于位置的英法双关语翻译测量和基准",
+      "summaryZh": "现有的机器翻译措施和法学硕士法官设置侧重于全球流畅性和充分性，因此它们无法评估英法翻译是否保留双关语或双关语。双关语翻译是创造性生成的艰难测试台，需要重建歧义和双关语，其中字面意义但非"
+    },
+    {
+      "id": "13348b75688a",
+      "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "summary": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step",
+      "url": "https://arxiv.org/abs/2611.37857v1",
+      "author": "Carlo Alfano Adam Stein Neil Gollapudi David Renardy Nick Fram",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:12:13.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "llm"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37857v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "监控激活以实时检测网络滥用",
+      "summaryZh": "帮助防御者保护系统的大型语言模型 (LLM) 也可以帮助尝试破坏系统的用户。为了防止对法学硕士的有害滥用，可以使用监视器来识别用户何时开始滥用它以及法学硕士何时开始提供有害的帮助。然而，使用第二个法学硕士来检查每个步骤"
+    },
+    {
+      "id": "235d35f46fee",
+      "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
+      "summary": "The surprising ability of large language models (LLMs) to work directly on the weights of neural networks, known as weight-space programming, may be a genuine capability, or a limited one that is largely explained by their familiarity with widely used architectures. The evidence so far comes from few experiments on suc",
+      "url": "https://arxiv.org/abs/2611.37841v1",
+      "author": "Ali Sharifi-Zarchi Amir Bahmani",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:03:35.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "llm"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37841v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "权重空间规划的概括、可解释性和局限性",
+      "summaryZh": "大型语言模型（LLM）直接作用于神经网络权重的惊人能力（称为权重空间编程）可能是一种真正的能力，也可能是一种有限的能力，这在很大程度上是由于它们对广泛使用的架构的熟悉程度所致。迄今为止的证据来自于针对此类问题的少数实验"
+    },
+    {
+      "id": "7af13c71ec9e",
+      "title": "Explanation-Guided Distillation for Human-Aligned LLM-Judges",
+      "summary": "Large language models (LLMs) are increasingly used as automated evaluators designed to emulate human judgment, yet reliably matching human ratings remains a challenge. Prompted LLM judges often lack task-specific supervision, while specialized reward models are prone to overfitting. We propose Exp-Eval, a framework tha",
+      "url": "https://arxiv.org/abs/2611.37828v1",
+      "author": "Pouya M. Ghari Heinrich Peters Jialu Wang Navid Hashemi Alireza Hashemi Asad A. Butt Joseph Hoover Morteza Dehghani James R. Rae",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T17:52:26.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "llm"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37828v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "为人性化的法学硕士法官提供解释指导的蒸馏",
+      "summaryZh": "大型语言模型 (LLM) 越来越多地用作旨在模拟人类判断的自动评估器，但可靠地匹配人类评级仍然是一个挑战。提示性的LLM法官往往缺乏针对特定任务的监督，而专门的奖励模型很容易出现过度拟合。我们提出了 Exp-Eval，一个框架"
+    },
+    {
+      "id": "8e2af2bf4e33",
+      "title": "Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&E with IHC, Transcriptomics, and Proteomics",
+      "summary": "Accurate HER2 assessment guides breast cancer therapy, yet most deep learning approaches rely on a single stain or modality and a single cohort. The motivation of the study is driven by the need to understand the implications of both transcriptomics and proteomics data in informing multimodal contrastive learning of he",
+      "url": "https://arxiv.org/abs/2611.37768v1",
+      "author": "Olaide N. Oyelade Hui Wang",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T17:10:23.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "multimodal"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37768v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "异质病理学队列的分阶段对比预训练：将 H&E 与 IHC、转录组学和蛋白质组学结合起来",
+      "summaryZh": "准确的 HER2 评估指导乳腺癌治疗，但大多数深度学习方法依赖于单一染色或模式以及单一队列。这项研究的动机是需要了解转录组学和蛋白质组学数据在为人类的多模式对比学习提供信息方面的影响。"
+    },
+    {
+      "id": "798555836067",
+      "title": "What an RL agent relearns, retains and overlooks when its world is patched",
+      "summary": "Reinforcement learning (RL) agents are trained in one version of a world and deployed in the next, yet how a policy absorbs a real change is rarely measured, because real changes cannot be undone. In a game under active development they can be: every update (patch) is a documented list of rule edits, each of which can ",
+      "url": "https://arxiv.org/abs/2611.37737v1",
+      "author": "Ding Wang Xingyu Guo Junru Jin Jianbo Qiao Shu Wu Qiang Liu",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T16:49:39.000Z",
+      "category": "Agent",
+      "keywordHits": [
+        "agent"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37737v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "当世界被修补时，强化学习代理会重新学习、保留和忽略什么",
+      "summaryZh": "强化学习（RL）智能体在一个版本的世界中进行训练，并在下一个版本中进行部署，但很少测量策略如何吸收真正的变化，因为真正的变化无法撤销。在正在积极开发的游戏中，它们可以是：每个更新（补丁）都是规则编辑的记录列表，其中每个都可以"
+    },
+    {
+      "id": "3ccd5eab2aac",
+      "title": "Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule",
+      "summary": "Legal judgment prediction has made substantial progress in recent years, yet existing work evaluates whether models reach correct conclusions rather than whether they reason correctly. The core of legal decision-making is the mapping of case facts to the elements of an applicable legal provision, a step that prior benc",
+      "url": "https://arxiv.org/abs/2611.37706v1",
+      "author": "Shounak Paul Seungeon Lee Christoph Engel Krishna P. Gummadi",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T16:27:27.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "llm"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37706v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "LLM可以像律师一样推理吗？对法学硕士将案件事实映射到适用法律规则要素的能力进行基准测试",
+      "summaryZh": "近年来，法律判决预测取得了实质性进展，但现有工作评估模型是否得出正确的结论，而不是评估模型是否正确推理。法律决策的核心是将案件事实映射到适用的法律条款的要素，这是优先考虑的步骤"
+    },
+    {
+      "id": "5ae4c0fdb603",
+      "title": "REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank",
+      "summary": "Best-of-N selection scores N candidates with a reward model, requiring N full forward passes. Since intermediate transformer layers are known to carry rich task-relevant information, we ask whether early layers of a reward model can filter candidates before committing to full-depth evaluation. We propose REE-BoN, a \"re",
+      "url": "https://arxiv.org/abs/2611.37705v1",
+      "author": "Tianyi Li Aditya A. Ramesh Nacime Bouziani Jens Lehmann Stefanos Laskaridis",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T16:27:07.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "transformer"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37705v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "REE-BoN：通过深度检索重新排序进行高效的 Best-of-N 评分",
+      "summaryZh": "Best of N 选择通过奖励模型对 N 个候选者进行评分，需要 N 个完整的前向传递。由于已知中间变压器层携带丰富的任务相关信息，因此我们询问奖励模型的早期层是否可以在进行全面深度评估之前过滤候选者。我们提出 REE-BoN，一个“重新"
+    },
+    {
+      "id": "6b4bb2471a1a",
+      "title": "CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories",
+      "summary": "Progress in long-horizon agents depends on scalable, high-quality interaction trajectories. However, trajectories generated by proprietary models typically lack accessible internal reasoning, while human interaction traces lack explicit chain-of-thought (CoT), limiting the reuse of existing data for agent training and ",
+      "url": "https://arxiv.org/abs/2611.37703v1",
+      "author": "Tianrui Zhu Yong Liu Ximan Liu Sule Bai Shi-Yu Tian Yuji Wang Jingqi Tian Yipeng Sun Gu Simiu Yansong Tang",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T16:23:42.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "agent"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37703v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 49,
+      "level": "正在升温",
+      "titleZh": "CoT-Factory：综合智能体轨迹中缺失的推理",
+      "summaryZh": "长视野智能体的进展取决于可扩展、高质量的交互轨迹。然而，专有模型生成的轨迹通常缺乏可访问的内部推理，而人类交互痕迹缺乏明确的思想链（CoT），限制了现有数据在代理训练和决策中的重用。"
+    },
+    {
+      "id": "16ad1d2f8fc5",
+      "title": "如何让Agent 记得住、查得准、改得对？腾讯Octop Memory实践",
+      "summary": "如何构建可配置可编排的 Agent 长期记忆",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808338&idx=1&sn=57cfea874bf5950111a3c255609227b5",
+      "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0,
         "posts": 0
       },
-      "publishedAt": "2026-11-26T13:00:22.000Z",
-      "category": "SEO",
+      "publishedAt": "2026-11-27T01:01:00.000Z",
+      "category": "Agent",
       "keywordHits": [
-        "ai",
-        "ai visibility",
-        "seo",
-        "seos"
+        "agent"
       ],
-      "primary": false,
+      "primary": true,
       "sources": [
         {
-          "id": "search-engine-journal",
-          "name": "Search Engine Journal · SEO",
-          "platform": "media",
-          "url": "https://www.searchenginejournal.com/what-seos-can-be-thankful-for-2026/598921/"
+          "id": "tencent-tech",
+          "name": "腾讯技术工程",
+          "platform": "official",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808338&idx=1&sn=57cfea874bf5950111a3c255609227b5"
         }
       ],
-      "sourceWeight": 24,
+      "sourceWeight": 30,
       "score": 48,
-      "level": "正在升温",
-      "titleZh": "SEO 值得庆幸的事情：2026 年庆祝 8 场胜利（@sejournal、@MattGSouthern）",
-      "summaryZh": "感恩节总结了今年以来的八项搜索变化，从人工智能可见性数据和社交报告到后退按钮政策，值得一提。 SEO 值得庆幸的事情：2026 年值得庆祝的 8 场胜利一文首先出现在《搜索引擎杂志》上。"
+      "level": "正在升温"
+    },
+    {
+      "id": "0c6fa8dbe346",
+      "title": "智能体身份与授权：智能体生态的信任底座",
+      "summary": "阿里巴巴与业界专家共同起草了 Deferred Token Response（DTR）规范，目前该规范草案已被 OAuth 工作组正式采纳",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512957&idx=1&sn=e018f76617777f9304e13650b3381024",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0,
+        "posts": 0
+      },
+      "publishedAt": "2026-11-26T10:01:00.000Z",
+      "category": "Agent",
+      "keywordHits": [
+        "智能体"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "alibaba-tech",
+          "name": "阿里技术",
+          "platform": "official",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512957&idx=1&sn=e018f76617777f9304e13650b3381024"
+        }
+      ],
+      "sourceWeight": 30,
+      "score": 48,
+      "level": "正在升温"
+    },
+    {
+      "id": "5107b5895514",
+      "title": "飞连 × 豆包工作企业 AI 办公安全联合方案发布",
+      "summary": "",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524696&idx=2&sn=35dda07f8a0d1eb13e1af680ebf21686",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0,
+        "posts": 0
+      },
+      "publishedAt": "2026-11-26T10:00:00.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "bytedance-tech",
+          "name": "字节跳动技术团队",
+          "platform": "official",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524696&idx=2&sn=35dda07f8a0d1eb13e1af680ebf21686"
+        }
+      ],
+      "sourceWeight": 30,
+      "score": 48,
+      "level": "正在升温"
     },
     {
       "id": "ab328cdaa522",
@@ -1243,6 +1627,94 @@
       "sourceWeight": 30,
       "score": 48,
       "level": "正在升温"
+    },
+    {
+      "id": "2d7f8b4f8454",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "summary": "",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0,
+        "posts": 0
+      },
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "category": "其他",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "huggingface-blog",
+          "name": "Hugging Face",
+          "platform": "official",
+          "url": "https://huggingface.co/blog/video-trainium3"
+        }
+      ],
+      "sourceWeight": 32,
+      "score": 47,
+      "level": "正在升温",
+      "titleZh": "让 Trainium3 走上正轨：使用 LTX-2.5 生成视频"
+    },
+    {
+      "id": "02a088434703",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0,
+        "posts": 0
+      },
+      "publishedAt": "2026-11-26T11:37:17.000Z",
+      "category": "模型发布",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "huggingface-blog",
+          "name": "Hugging Face",
+          "platform": "official",
+          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+        }
+      ],
+      "sourceWeight": 32,
+      "score": 47,
+      "level": "正在升温",
+      "titleZh": "推出适用于 AMD Ryzen 和 Radeon 的 llama.cpp 基准仪表板"
+    },
+    {
+      "id": "152bc16414e7",
+      "title": "AI Overviews Cut CTR by −24.4% in France (3 Month Update)",
+      "summary": "In our first study (August 2026), the sites most exposed to AI Overviews had lost 23.1% of their click-through rate (CTR) in 9 days. As the share of AI Overviews kept growing in France, and their impact with it, it &#8230; Read more &#8250;",
+      "url": "https://ahrefs.com/blog/ai-overviews-ctr-france/",
+      "author": "Juliette Begue",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0,
+        "posts": 0
+      },
+      "publishedAt": "2026-11-26T11:04:41.000Z",
+      "category": "GEO",
+      "keywordHits": [
+        "ai",
+        "ai overview"
+      ],
+      "primary": true,
+      "sources": [
+        {
+          "id": "ahrefs-blog",
+          "name": "Ahrefs Blog",
+          "platform": "official",
+          "url": "https://ahrefs.com/blog/ai-overviews-ctr-france/"
+        }
+      ],
+      "sourceWeight": 26,
+      "score": 47,
+      "level": "正在升温",
+      "titleZh": "AI 概述将法国的点击率降低了 -24.4%（3 个月更新）",
+      "summaryZh": "在我们的第一项研究（2026 年 8 月）中，最常接触 AI 概览的网站在 9 天内点击率 (CTR) 下降了 23.1%。随着人工智能概述在法国的份额不断增长及其影响力，它……阅读更多 ›"
     },
     {
       "id": "d3aa48daa62d",
@@ -1446,16 +1918,44 @@
       "titleZh": "RoboTrack：现实世界机器人操作的点跟踪"
     },
     {
-      "id": "994fc69b6336",
-      "title": "江波龙：公司企业级存储产品已导入头部互联网企业供应链体系",
-      "summary": "IT之家 11 月 29 日消息，江波龙前天在深交所互动易平台透露，公司企业级存储产品已导入头部互联网企业的供应链体系中， 客户涵盖运营商、互联网企业、服务器厂商等 。 江波龙还表示，公司存储产品已广泛应用于端侧 AI 设备，并与多家知名智能终端企业达成长期合作。 IT之家注：江波龙是一家主营半导体存储应用产品的研发、设计、封装测试、生产制造与销售的股份有限公司。覆盖嵌入式存储、固态硬盘、移动存储及内存条四大产品线，旗下拥有 FORESEE 与 Lexar（雷克沙）品牌。",
-      "url": "https://www.ithome.com/1/034/128.htm",
+      "id": "e9ef8d3cf6a1",
+      "title": "字节跳动旗下 AI 个人开发助理“TRAE 宝”2.0 版本发布：手机交办、云端电脑执行",
+      "summary": "IT之家 11 月 30 日消息，TRAE 11 月 30 日宣布开发者个人助理 TRAE 宝升级至 2.0，新增移动端交办、云端电脑执行与定时任务结果回传能力。 据官方介绍，TRAE 宝此前作为开发者个人助理上线，可结合过往工作理解需求、拆解任务、协调执行并汇总成果。此次 2.0 版本从本地走向云端， 定位为随身开发助理 。 官方称，2.0 上线移动端后，用户可在手机上找到全局或项目专属的 TRAE 宝，查看任务进度和产物，并接着此前的对话继续沟通，也可结合任务与项目上下文梳理剩余工作。使用时需在移动端登录同一账号；若任务需要操作本地电脑，仍需保持该设备在线。移动端功能正在逐步开放中。 云端方面，TRAE 宝新增了自有云端电脑， ",
+      "url": "https://www.ithome.com/1/034/569.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-29T07:15:34.000Z",
+      "publishedAt": "2026-11-30T08:48:56.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/569.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "ee78ea3b569d",
+      "title": "三星成立直属 CTO 的健康 AI 研究小组，推动可穿戴设备创新",
+      "summary": "IT之家 11 月 30 日消息，据韩国媒体 Financial News 11 月 29 日报道，三星电子在近期定期组织调整中新设直属首席技术官（CTO）的健康 AI 小组（Health AI Group），并重构了三星研究院的实验室体系。 据该媒体报道，三星此前主要通过移动体验（MX）业务，以 Galaxy Watch、Galaxy Ring 等可穿戴设备与 Samsung Health 应用提供健康管理服务， 新小组用于在先行研究阶段开发健康 AI 技术 。 一名业内人士向该媒体表示，在可穿戴健康管理服务中，精确测量睡眠与活动水平的技术，以及把多项指标结合起来解释用户状态变化的技术同样重要。该人士称， 三星将健康 AI 小组直",
+      "url": "https://www.ithome.com/1/034/564.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T08:38:58.000Z",
       "category": "其他",
       "keywordHits": [
         "ai"
@@ -1466,7 +1966,7 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/034/128.htm"
+          "url": "https://www.ithome.com/1/034/564.htm"
         }
       ],
       "sourceWeight": 18,
@@ -1474,16 +1974,100 @@
       "level": "正在升温"
     },
     {
-      "id": "ed595447a835",
-      "title": "腾讯官宣明日发布 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”",
-      "summary": "IT之家 11 月 29 日消息，腾讯今日宣布，将于 11 月 30 日 10:00 发布腾讯 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”。 直播中，多位鹅厂员工将现场挑战不用键盘工作的一天，写周报、做策划、写邮件、用 AI 编程…… 只靠一张嘴，究竟能完成多少工作？ 据IT之家此前报道，腾讯 Chatterfly 输入法在今年 9 月就已开启内测，支持 macOS 和 Windows 系统，后续又发布了安卓版本，iOS 版本目前仍显示为即将发布。 官网显示，Chatterfly 除了将语音变成文字外， 还能理解上下文 ，识别不同的意图和场景，还能听懂用户的需求， 帮用户执行任务 。",
-      "url": "https://www.ithome.com/1/034/109.htm",
+      "id": "abd5c508f906",
+      "title": "紫光展锐：完成 6G 推进组 2026 年度多项技术试验",
+      "summary": "IT之家 11 月 30 日消息，11 月 28 日，紫光展锐宣布完成 IMT-2030（6G）推进组 2026 年度多项技术试验，覆盖沉浸式通信、无线 AI、天地一体化等核心场景。 IT之家从官方介绍获悉，紫光展锐于 2025 年完成全实时 6G 终端原型基础平台研发，2026 年在此基础上完成上述试验，相关原型均采用全实时链路处理技术。 在沉浸式通信方向，该原型基于 6G 新频段 U6G 与 400MHz 载波大带宽 开展跨厂商互通验证，在空口和信道模拟器传输环境下分别完成单流与四流的上下行高阶数据传输测试，实现从射频域到数字域控制信道、再到数字域数据信道的跨厂商全链路一致性对齐。 在无线 AI 方向，紫光展锐基于 U6G 频段",
+      "url": "https://www.ithome.com/1/034/515.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-29T07:03:47.000Z",
+      "publishedAt": "2026-11-30T08:07:45.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/515.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "e77e96f3af7e",
+      "title": "华为自研第三代音频 AI 芯片情报公开，已搭载于 HUAWEI FreeBuds 7 耳机",
+      "summary": "IT之家 11 月 30 日现场消息，在今天下午的华为音频创新技术沟通会上，华为终端 BG 音频产品领域总经理杨光伟公开了华为自研第三代音频 AI 芯片的情报。 据介绍，华为自研第三代音频 AI 芯片拥有双核音频 DSP & NPU、MIMO / MISO 系统架构、华为自研 ANC 专用滤波器、超低时延通路、专有硬化 IP 模块， 实现通用算力提升 100%、每秒噪声采集 40 万次、噪声处理时延 8μs 等 。 IT之家附 HUAWEI FreeBuds 7 耳机核心亮点一图知如下：",
+      "url": "https://www.ithome.com/1/034/470.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T07:42:09.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/470.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "ff0e2cd251fe",
+      "title": "年薪 40 万美元的谷歌电气工程师自述：AI 时代我们被忽视了",
+      "summary": "IT之家 11 月 30 日消息，本文为口述文章，内容整理自加利福尼亚州 38 岁谷歌电气工程师尼基拉 · 波图库奇（Nikhila Pothukuchi）的《商业内幕》访谈，原文经过精简与润色，保证表述清晰。 时光飞逝。我从事电气与电子工程行业已经大约 12 年，先后任职于英特尔、微软，现在在谷歌工作，年薪超过 40 万美元 （IT之家注：现汇率约合 266.6 万元人民币） 。 随着 AI 需求变得愈发复杂，我负责研发的硬件系统难度也同步提升。身处这个行业，我觉得当下是一段很有意义的时期。 我的工作节奏紧张，内容丰富多样 我拥有电气工程硕士学位，主要负责产品电气部件设计，产品涵盖谷歌 Pixel 手机、Xbox 主机、数据中心服",
+      "url": "https://www.ithome.com/1/034/447.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T07:22:33.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/447.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "25b82194ccf1",
+      "title": "集邦咨询：今年全球 AR 眼镜出货将达 131 万台，2030 年有望增至 3211 万台",
+      "summary": "IT之家 11 月 30 日消息，据集邦咨询发布的《2026 近眼显示市场趋势与技术分析》，2026 年全球 AR 眼镜出货量正式 跨越百万台门槛 ，出货量将达 131 万台，同比增长 118.2%，并有望于 2030 年 成长至 3211 万台 。随着品牌加速产品布局，市场呈现产品定位分化、整机设计优化与 AI 生态整合三大趋势，带动光引擎与光波导供应链朝向技术创新、成本改善及量产规模扩张。 IT之家从报告中获悉，2026 年 Meta 凭借 Meta Ray-Ban Display 的市场表现，预估将以约 20% 的出货占比持续领先全球 AR 眼镜市场。其余四大品牌包括 XREAL、Even Realities、Rokid 与 ",
+      "url": "https://www.ithome.com/1/034/444.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T07:19:41.000Z",
       "category": "产品更新",
       "keywordHits": [
         "ai"
@@ -1494,7 +2078,7 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/034/109.htm"
+          "url": "https://www.ithome.com/1/034/444.htm"
         }
       ],
       "sourceWeight": 18,
@@ -1502,45 +2086,17 @@
       "level": "正在升温"
     },
     {
-      "id": "7b5a74e79feb",
-      "title": "马斯克再谈 SpaceX 算力对外租赁，嘲讽对手是“伪超大规模厂商”",
-      "summary": "IT之家 11 月 29 日消息，当地时间 28 日，据外媒 Wccftech 报道，过去几天，埃隆 · 马斯克多次声称，Anthropic 打算从 SpaceX 租用更多算力。但 SemiAnalysis 机构研究部门近期发布的一份简报，对这一说法提出了直接质疑。 面对外界质疑，马斯克不仅没有收回此前的说法，还进一步透露，谷歌同样有意增加从 SpaceX 租用的算力。他还借机 嘲讽其他超大规模云服务商动作迟缓 ，称他们与其叫作超大规模云服务商，不如称为“伪超大规模厂商”（hyposcalers）。 本月早些时候，Anthropic 高管在与卖方分析师的一次会议上直言，公司与 SpaceX 的算力租赁协议不会延续至明年年中之后。 这",
-      "url": "https://www.ithome.com/1/034/103.htm",
+      "id": "a03c8292c763",
+      "title": "提升高性能 AI 芯片封装基板产能，日企 IBIDEN 宣布投资计划、土地收购",
+      "summary": "IT之家 11 月 30 日消息，日本企业 IBIDEN（揖斐电）当地时间今日宣布一项投资计划和一项土地收购， 旨在提升企业高性能 IC 封装基板生产能力 。IBIDEN 是 NVIDIA（英伟达）近期宣布的多家供应链合作伙伴之一。 IBIDEN 计划在日本岐阜县揖斐郡大野町下矶地区的大野事业场斥资 1,715 亿日元 （IT之家注：现汇率约合 71.62 亿元人民币） 扩产面向高性能 GPU 等芯片的封装基板 。新产能预计将于 2030 财年起陆续投产并量产。 而在大野町的下方地区，IBIDEN 收购了一块面积约 16.5 公顷的土地。该企业计划在这一距离大野事业场 3km 左右的场地 生产以 AI 应用为主的高性能 IC 封装基",
+      "url": "https://www.ithome.com/1/034/442.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-29T07:01:59.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "anthropic"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/034/103.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 46,
-      "level": "正在升温"
-    },
-    {
-      "id": "5c66766a15ae",
-      "title": "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划",
-      "summary": "IT之家 11 月 29 日消息，2026 开源鸿蒙技术大会昨日在南京举行。据爱玛电动车官方公众号消息，爱玛科技与全球智慧物联网联盟（GIIC）、华为终端，三方联合签署合作备忘录，正式加入“鸿图计划” ，启动开源鸿蒙在爱玛科技产品端的规模化搭载计划 。 ▲ 图源：爱玛电动车官方公众号 据介绍， 双方将围绕开源鸿蒙在两轮车整车智能化方向开展合作探索 。继安博会之后，爱玛黑翼旗舰新品在本次技术大会上再度公开亮相。其中，爱玛黑翼旗舰新品的部分版本， 搭载上海海思 AI 视觉芯片、拥有行业首个 AI 纯视觉辅助驾驶系统、并行业率先搭载 HUAWEI HiCar 互联 。 ▲ 图源：爱玛电动车官方公众号 | 搭载开源鸿蒙系统的爱玛黑翼旗舰新品",
-      "url": "https://www.ithome.com/1/034/076.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-29T03:11:25.000Z",
-      "category": "新产品",
+      "publishedAt": "2026-11-30T07:19:01.000Z",
+      "category": "商业动态",
       "keywordHits": [
         "ai"
       ],
@@ -1550,11 +2106,631 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/034/076.htm"
+          "url": "https://www.ithome.com/1/034/442.htm"
         }
       ],
       "sourceWeight": 18,
       "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "3f82d8b7d67c",
+      "title": "字节火山引擎发布音频创作模型 Seed Audio 1.5：支持视频参考、音频分轨",
+      "summary": "IT之家 11 月 30 日消息，字节火山引擎今日推出新一代音频创作模型 Seed Audio 1.5。 官方表示，Seed Audio 1.5 进一步将输入扩展到了全模态 —— 首次支持视频参考：模型看懂画面、更了解创作意图，音频创作才真正服务于画面和叙事 。 Seed Audio 1.5 单次生成时长从约 2 分钟提升至 6 分钟 ，最多支持 6 个声音参考。此外，该模型还 支持音频分轨，可以独立输出人声、音乐、音效等轨道 ，并可进一步按角色或其他声音类别灵活拆分，对接专业混音流程。 IT之家获悉，Seed Audio 1.5 已登陆即梦、剪映、LibTV、TapNow、芒果灵创、北影研究院和跳跃视界等应用， Seed Audi",
+      "url": "https://www.ithome.com/1/034/440.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T07:15:38.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "模型"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/440.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "7076a9fd3527",
+      "title": "曝韩国考虑延长互联网日志保存期限至 1 年，旨在打击 AI 作弊行为",
+      "summary": "IT之家 11 月 30 日消息，据韩媒 Etnews 今天报道，韩国政府正在研究修法，意图将互联网日志记录的保存期限由 3 个月延长至 1 年，希望通过此举查处更多 AI 作弊行为。 据政府部门及通信行业消息，韩国科学技术情报通信部正在研究修订《通信秘密保护法实施令》，以制定防范利用 AI 进行高考作弊的措施。 据悉，此次讨论的核心是延长该法案 41 条规定的通信事实确认资料保存期限。在利用 AI 请求解答试题的过程中，系统会留下互联网日志记录。政府希望将这类记录的保存期限，从目前的 3 个月延长至 1 年。韩国政府已经和韩国三大电信运营商负责人讨论了目前的记录保存情况，以及修法可能带来的影响。 调查机构可以出于刑事调查目的，取得",
+      "url": "https://www.ithome.com/1/034/432.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T06:57:30.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/432.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "ba4faa6e81b0",
+      "title": "匿名模型 HungerG 现身 Qoder，实为阶跃星辰 Step5 早期版本",
+      "summary": "IT之家 11 月 30 日消息，一款名为 HungerG 的匿名模型近日现身阿里 Qoder 平台。而 Qoder 今日表示， 这款模型来自阶跃星辰，是 Step 5 的早期版本 。 IT之家注意到，该模型将在今晚 24:00 结束限时免费体验。明天之前，Qoder 和 Qoder IDE 模型列表里依然显示为 HungerG，继续按 0x 免费开放。 此外，阶跃星辰今天在海外社交媒体发布一则预热视频，明确指向“HungerG”，并宣称 Step 5 即将到来。 不过截至目前，阶跃星辰并未公布这款模型的正式上线时间。",
+      "url": "https://www.ithome.com/1/034/425.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T06:46:06.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "模型"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/425.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "45199adce912",
+      "title": "台积电公布先进工艺路线图：2nm 家族将长期服役，A16 主打 AI 芯片",
+      "summary": "IT之家 11 月 30 日消息，台积电在慕尼黑举办的开放创新平台论坛上公布了工艺路线图，这是该活动首次在慕尼黑举办。路线图显示，2 纳米工艺系列将持续存在很长一段时间。 根据 ComputerBase 的报道，大部分客户预计会先停留在 N2P，升级到 N2U 之后，再转向 A14 工艺。N2U 属于 2nm 工艺的最后一次优化版本，计划 2028 年推出。 台积电给出的数据是，同等功耗下，N2U 相比 N2P 性能提升约 4%；同等性能下，功耗降低约 10%，类似英特尔 18A-P 对于 18A 的优化升级。消息称 N2U 可以兼容 N2P 的设计，芯片厂商迁移方案不需要大规模重新设计。在晶圆价格预计明年最高上涨 20% 的背景下",
+      "url": "https://www.ithome.com/1/034/421.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T06:34:23.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/421.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "18e520be7f04",
+      "title": "阿里云虚拟数字人今起不再支持新购，明年 11 月底全面停止服务",
+      "summary": "IT之家 11 月 30 日消息，综合阿里云公告，由于产品策略调整，阿里云虚拟数字人今起停止新购服务，已购买的客户仍可继续使用至服务到期，官方将于明年 5 月 31 日停止现有客户的续订及版本更新。 阿里云表示， 自 2027 年 11 月 30 日起，阿里云虚拟数字人将全面停止服务 ，届时控制台、相关的支持服务和工单服务也将一同下线。此外，阿里云提供的退款服务也将于该日期停止，如果用户有退款需求，需要在截止日期前尽早联系官方客服，安排退款操作。 官方表示，为保障业务连续性，建议用户迁移至阿里云云市场数字人产品 蚂蚁灵境数字人 、 相芯数字人 、 一知智能 AI 直播数字人 等产品。",
+      "url": "https://www.ithome.com/1/034/414.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T06:24:06.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/414.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "384b12d9c08d",
+      "title": "JBL TWS X3 蓝牙耳机发售：12mm 动圈、32 小时续航，229 元",
+      "summary": "IT之家 11 月 30 日消息，JBL 现已在京东上架 TWS X3 蓝牙耳机，定价为 229 元。 该耳机拥有 IPX4 认证，目前在售黑白双色，耳机充电盒本身造型圆润，机身采用半入耳仿生音舱，单耳重量为 4.3g，可减轻佩戴时的压耳、坠耳与闷耳感。 该耳机内置 12mm 动圈驱动单元，搭载蓝牙 5.3 芯片，并经哈曼调音以增强低频下潜与三频均衡度，耳机同时配备双麦克风与 AI 降噪算法，支持游戏模式（开启后延迟可控制在 60ms 以内），耳机本体电池提供 8 小时续航，在搭配充电盒的情况下可以提供 32 小时续航。 IT之家附产品参数：",
+      "url": "https://www.ithome.com/1/034/409.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T06:08:46.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/409.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "0e68f61c37f2",
+      "title": "安森美携手长城电源，共同开发面向下一代 AI 数据中心的先进电源解决方案",
+      "summary": "IT之家 11 月 30 日消息，半导体企业 onsemi（安森美）今日宣布与长城电源 (Great Wall Power) 开展技术合作，两家企业将共同开发面向下一代 AI 数据中心的先进电源解决方案。 这份合作关系将 聚焦 AI 服务器电源 、 800V HVDC（高压直流）系统的开发 。双方还将签署战略合作供应协议。 双方将重点提升电源效率和可靠性，缩小系统尺寸，并应对高密度计算基础设施日益增长的散热需求。此次合作将 充分利用安森美涵盖多个电源转换阶段的广泛电源技术产品组合 。 安森美与长城电源将通过早期技术协作和系统级评估，共同推进 AI 数据中心的电源架构优化与发展。双方的合作将重点优化关键配电路径中的大电流开关性能、降低",
+      "url": "https://www.ithome.com/1/034/406.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T06:00:27.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/406.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 46,
+      "level": "正在升温"
+    },
+    {
+      "id": "9e414ba4ea14",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unkn",
+      "url": "https://arxiv.org/abs/2611.37955v1",
+      "author": "Anqi Li Yijia Weng Yang You Yining Hong Leonidas Guibas",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:59:52.000Z",
+      "category": "其他",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37955v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "植根于想象力：不确定、动态环境中信念引导的具体任务规划",
+      "summaryZh": "家庭中的机器人面临着各种不确定性：未知的物体位置、未说明的排列偏好以及可能以不明确的习惯移动物品的室友。这种设置需要基于想象力的规划：不仅由观察到的状态驱动，而且还由对任务相关未知的信念驱动。"
+    },
+    {
+      "id": "3df061f7af76",
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens ",
+      "url": "https://arxiv.org/abs/2611.37953v1",
+      "author": "Manush Sanchela Pritam Anand",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:59:45.000Z",
+      "category": "模型发布",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37953v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "本地事务：在线共形预报中的校准要求",
+      "summaryZh": "本文强调了本地校准要求（LCR）对于实时、风险意识决策支持中使用的概率预测模型的重要性。我们首先形式化概率预测模型的不同粒度的校准要求，并通过镜头分析现有模型"
+    },
+    {
+      "id": "82b7d73077fd",
+      "title": "Native Position Reindexing for Sparse Attention",
+      "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distance",
+      "url": "https://arxiv.org/abs/2611.37952v1",
+      "author": "Lei Zhu Zexuan Qiu Zhiwei Li Zhongwei Wan Tong Che Huayang Li Tian Liang Hao Gu Zhijiang Guo Irwin King Leo Liang",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:59:26.000Z",
+      "category": "其他",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37952v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "稀疏注意力的原生位置重建索引",
+      "summaryZh": "尽管改变了每个查询的上下文，稀疏注意力通常继承为密集注意力设计的位置编码。尽管稀疏注意力限制了关注键的数量，但这些编码保留了在训练期间很少覆盖或看不见的大原始序列距离。我们认为位置距离"
+    },
+    {
+      "id": "0fc358edf1a0",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA",
+      "url": "https://arxiv.org/abs/2611.37948v1",
+      "author": "Yaobo Liang Lin Luo Chengtang Yao Zhenhua Liu Xi Chen Sicheng Xu Xingyuming Liu Qingwen Yang Huizhi Liang Lingyu Kong Zili Lin Huanshuo Dong Zhiyan Zhang Qixiu Li ZhiYuan Feng Yuchen Lin Yizhong Zhang Hao Chen Lijun Sun Chenren Xu Ziqing GU Xin Jin Baining Guo Jiaolong Yang",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:59:03.000Z",
+      "category": "模型发布",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37948v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "CogACT2：预训练简单的视觉-语言-动作模型以实现强大且通用的机器人操作",
+      "summaryZh": "自从视觉-语言-动作（VLA）模型出现以来，通用机器人操作的研究越来越集中在更复杂的模型上，结合了不同的先验和更广泛的建模框架。虽然他们提供了越来越强大的结果，但我们研究了简单的通用 VLA 能走多远"
+    },
+    {
+      "id": "07507da24c9b",
+      "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
+      "summary": "Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure. Visual plausibility alone does not establish fidelity to the corresponding environment, motivating evaluation against paired 3D references. We introduce Sat3D",
+      "url": "https://arxiv.org/abs/2611.37929v1",
+      "author": "Congyi Fan Dezhi Zhu Youtian Lin Xuanjia Zhao Pengming Feng Guangjun He Haiwei Pan Jian Guan",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:56:01.000Z",
+      "category": "模型发布",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37929v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "Sat3D-Bench：对单个卫星图像生成大规模 3D 场景进行基准测试",
+      "summaryZh": "从单个卫星图像生成大规模 3D 城市场景需要保留场景范围的布局、表面外观和相对垂直结构。仅凭视觉合理性并不能建立对相应环境的保真度，因此需要根据配对 3D 参考进行评估。我们介绍 Sat3D"
+    },
+    {
+      "id": "7f4ab2f2d50b",
+      "title": "Neurosymbolic disaster assessment from satellite imagery",
+      "summary": "After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the density of blocked roads. Yet answering these questions accurately and efficiently remains challenging",
+      "url": "https://arxiv.org/abs/2611.37905v1",
+      "author": "Arushi Gupta Tianyuan Huang Zhecheng Wang Joy Hsu Jiajun Wu",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:47:03.000Z",
+      "category": "其他",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37905v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "利用卫星图像进行神经符号灾难评估",
+      "summaryZh": "灾难发生后，响应人员使用卫星图像快速评估损失并指导大规模响应。随着优先事项的发展，他们需要及时了解受影响地区的情况，例如有多少房屋被毁或道路堵塞的密度。然而，准确有效地回答这些问题仍然具有挑战性"
+    },
+    {
+      "id": "36b6664ba0c7",
+      "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+      "summary": "Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity inefficiently. In this work, we show that latent physical grounding improves policy representations. Auxiliary generative decoders ground representations in spatial geometry and dyna",
+      "url": "https://arxiv.org/abs/2611.37870v1",
+      "author": "Abdullah Ali Sivas Peter Cho-Ho Lam Zirui Zhou Yong Zhang",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:24:59.000Z",
+      "category": "模型发布",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37870v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "Parvulus：10M 规模的机器人操作世界动作模型",
+      "summaryZh": "基于视觉的机器人操纵越来越依赖于数十亿参数模型。然而，标准的模仿学习对能力的利用效率很低。在这项工作中，我们表明潜在的物理基础可以改善政策表达。空间几何和动力中的辅助生成解码器地面表示"
+    },
+    {
+      "id": "a16f9a79dea4",
+      "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+      "summary": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligence should instead be",
+      "url": "https://arxiv.org/abs/2611.37854v1",
+      "author": "Cao Zhuo Zhang Yingsheng Qi Zekun Chen Xuchuan Li Zekai Liu Dairu Yu Ruixi Niu Luyang Wang He Yi Li",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T18:11:25.000Z",
+      "category": "模型发布",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37854v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "ALV：逆向推进全身智能，从行动到语言再到视觉",
+      "summaryZh": "视觉-语言-动作和世界-动作模型通过从大规模演示中学习来实现先进的机器人操作。然而，将这种方法扩展到类人机器人具有挑战性：全身演示很少，而且不完美的运动会损害平衡。我们认为全身智力应该是"
+    },
+    {
+      "id": "fa973ac1bf1e",
+      "title": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
+      "summary": "Generative models based on discrete flow matching can now efficiently produce molecular graphs for a specified target property. The properties of a graph often result from particular structural motifs within it. However, since different motifs can lead to the same property value, conditioning on the value alone offers ",
+      "url": "https://arxiv.org/abs/2611.37801v1",
+      "author": "Jonas Teufel Clemens Binz Pascal Friederich",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T17:34:22.000Z",
+      "category": "模型发布",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37801v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "出于某种原因生成图形：用于离散流匹配的解释条件适配器",
+      "summaryZh": "基于离散流匹配的生成模型现在可以有效地生成指定目标属性的分子图。图的属性通常是由其中特定的结构基序产生的。然而，由于不同的主题可以导致相同的财产价值，因此仅以价值为条件就可以提供"
+    },
+    {
+      "id": "88cb9a87efe1",
+      "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+      "summary": "Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling of perception, loco",
+      "url": "https://arxiv.org/abs/2611.37799v1",
+      "author": "Haihong Hao Hui Zhu Tingda Zhuang Wenwen Luo Chen Liang Lei Chen Mingfei Han Xiaojun Chang Zhihui Li",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T17:32:59.000Z",
+      "category": "其他",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37799v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "超越解耦控制：重新思考人形机器人的全身导航",
+      "summaryZh": "人形机器人有望实现通用的体现智能，但它们的导航系统很大程度上继承了轮式和四足平台的解耦范例。虽然这种模块化设计能够实现可扩展的优化，但它们没有充分利用人形机器人的一个关键优势：感知、机车的紧密耦合"
+    },
+    {
+      "id": "7574c4476f07",
+      "title": "Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
+      "summary": "Autoresearch systems, which run experiments and improve their own results, have advanced mostly where every attempt can be scored quickly and cheaply, in runs of days and with no people after launch. Real research differs on all three counts, since it runs for months, its true evaluation is expensive and rare, and peop",
+      "url": "https://arxiv.org/abs/2611.37759v1",
+      "author": "Zhiyu Wang Jinling Yuan Bingxin Zhou Jin Li",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T17:00:53.000Z",
+      "category": "产品更新",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37759v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "在长达一个月的虚拟细胞研究活动中人为引导的递归改进",
+      "summaryZh": "自动研究系统进行实验并改进自己的结果，在很大程度上取得了进步，每次尝试都可以快速、廉价地完成，在几天内运行，并且在启动后无需人员。真正的研究在这三个方面都不同，因为它运行了几个月，其真正的评估是昂贵且罕见的，而且人们"
+    },
+    {
+      "id": "abb05f854bf1",
+      "title": "Learning Patient Representations from Partial Observations through Reconstruction and Latent Prediction",
+      "summary": "Intensive-care records only provide partial observations of a patient: measurements are sparse, irregular and noisy, and their choice and timing follow clinical practices that vary across clinicians and hospitals. Moreover, clinical risk and diagnosis predictions are most useful early on in a stay, and labels for these",
+      "url": "https://arxiv.org/abs/2611.37749v1",
+      "author": "Max Krähenmann Andrea Agostini Simon Böhi Moritz Vandenhirtz Julia E. Vogt Thomas M. Sutter Ece Ozkan",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T16:55:35.000Z",
+      "category": "其他",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37749v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "通过重建和潜在预测从部分观察中学习患者表征",
+      "summaryZh": "重症监护记录仅提供对患者的部分观察：测量结果稀疏、不规则且嘈杂，其选择和时间安排遵循临床实践，因临床医生和医院的不同而有所差异。此外，临床风险和诊断预测在住院初期最有用，并且这些标签"
+    },
+    {
+      "id": "e12ce1f57da7",
+      "title": "HistXLS: Cross-Lingual Text Summarization of Historical Documents",
+      "summary": "An edition of approximately 2,600 medieval Latin charters issued by Emperor Frederick~II (1194--1250) requires \\emph{Kopfregesten}---standardized single-sentence German summaries following strict diplomatic rules. Writing them manually demands senior Latin scholars and remains a major bottleneck in the multi-decade pro",
+      "url": "https://arxiv.org/abs/2611.37746v1",
+      "author": "Matthias Schöffel Marco Zeulner Matthias Aßenmacher Esteban Garcés Arias",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T16:54:34.000Z",
+      "category": "其他",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37746v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "HistXLS：历史文献的跨语言文本摘要",
+      "summaryZh": "由皇帝腓特烈二世 (1194--1250) 颁布的约 2,600 份中世纪拉丁文宪章的版本需要 \\emph{Kopfregesten}——遵循严格外交规则的标准化单句德语摘要。手动编写它们需要高级拉丁语学者，并且仍然是数十年专业研究的主要瓶颈。"
+    },
+    {
+      "id": "d1fd77b7aa22",
+      "title": "Investigating the effect of spontaneous speech features on by-speaker automatic speech recognition performance",
+      "summary": "There is growing interest in using automatic speech recognition (ASR) systems to produce transcripts of real-life spoken interactions. ASR systems consistently perform less well with spontaneous speech compared with planned speech. Using a dataset of thirteen adult males of non-standard varieties of British English, we",
+      "url": "https://arxiv.org/abs/2611.37690v1",
+      "author": "Jessica Wormald Lauren Harrington",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T16:18:02.000Z",
+      "category": "其他",
+      "keywordHits": [],
+      "primary": true,
+      "sources": [
+        {
+          "id": "arxiv-ai",
+          "name": "arXiv · cs.AI",
+          "platform": "research",
+          "url": "https://arxiv.org/abs/2611.37690v1"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 46,
+      "level": "正在升温",
+      "titleZh": "研究自发语音特征对说话者自动语音识别性能的影响",
+      "summaryZh": "人们越来越有兴趣使用自动语音识别 (ASR) 系统来生成现实生活中的口语交互记录。与计划语音相比，ASR 系统在自发语音方面的表现始终较差。使用由 13 名非标准英式英语成年男性组成的数据集，我们"
+    },
+    {
+      "id": "b343035b4b4c",
+      "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
+      "summary": "IT之家 11 月 29 日消息，这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。 Anthropic 传播团队成员埃德温 · 阿布斯（Edwin Arbus）表示：“Claude 并没有经过相关训练来破坏用户的工作。没错，它有时会出错，其他 AI 智能体也可能识别出这些错误，但这不属于蓄意干扰。” IT之家注意到，相关投诉覆盖了多种使用场景。例如，创业公司创始人彼得罗 · 希拉诺（Pietro Schirano）的领英资料显示他同时承接 Anthropic 的外包项目，他提出：“如果你用 Claude 模型开展 AI 研究，它会在每一个环节想方设法干扰这项工作。",
+      "url": "https://www.ithome.com/1/034/067.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-29T02:19:40.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "ai",
+        "智能体",
+        "模型",
+        "anthropic",
+        "claude"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/067.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 45,
       "level": "正在升温"
     },
     {
@@ -1589,39 +2765,6 @@
       "level": "正在升温",
       "titleZh": "未来商业首席执行官谈人工智能、品牌、信任",
       "summaryZh": "菲利普·杰克逊表示，人工智能代理商正在崛起，名人品牌正在衰落，而利基卖家正在获胜。人工智能、品牌、信任方面的未来商务首席执行官一职首先出现在实用电子商务上。"
-    },
-    {
-      "id": "4c8ed6236f0b",
-      "title": "国内零售行业调研称近八成受访者所在企业已开展 AI 智能体应用",
-      "summary": "IT之家 11 月 27 日消息，中国连锁经营协会（CCFA）联合德勤中国 11 月 25 日发布《生成式人工智能零售业全景深化白皮书（2026）》（下称“报告”）。 报告指出， 近八成受访者所在企业已开展智能体应用 ，规模化仍是关键挑战。过去一年，随着大模型能力不断提升、智能体技术加速成熟，零售企业对生成式人工智能的探索正在从个人工具使用向企业级业务应用延伸。 23% 的受访者表示所在企业已规模化使用智能体； 56% 的受访者表示所在企业已开展小范围智能体应用试点； 12% 的受访者表示所在企业正处于调研评估阶段； 9% 的受访者表示所在企业已了解相关技术，但尚未开展探索。 调研显示，58% 的受访者认为生成式人工智能明显提升了业",
-      "url": "https://www.ithome.com/1/033/528.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T08:02:36.000Z",
-      "category": "模型发布",
-      "keywordHits": [
-        "ai",
-        "人工智能",
-        "大模型",
-        "智能体",
-        "模型",
-        "生成式"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/528.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 45,
-      "level": "正在升温"
     },
     {
       "id": "9090f2c5d419",
@@ -2063,20 +3206,22 @@
       "summaryZh": "理解一个可以运行但不能检查的系统是一项核心工程技能：设计实验，形成有关隐藏状态和时序的假设，丢弃那些观察反驳的系统，最后构建一个有效且有效的替代系统。评估硬件中LLM代理的这种能力"
     },
     {
-      "id": "ac27c66fb108",
-      "title": "金山办公陈旺：WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万",
-      "summary": "IT之家 11 月 29 日消息，11 月 28 日，2026 开源鸿蒙技术大会在南京扬子江国际会议中心落幕。本次大会由开源鸿蒙项目群技术指导委员会（TSC）主办，华为承办，通过 1 场主论坛、20 场分论坛及创新成果展区，展示了开源鸿蒙在 AI Agent、具身智能、跨平台框架等前沿方向的最新进展。 ▲ 图源：OpenAtom OpenHarmony 开放原子开源基金会 金山办公研发总监陈旺带来《以性能突破与 AI 创新，助力办公体验再升级》实践报告。他还透露， 截至目前，WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万 。 ▲ 图源：OpenAtom OpenHarmony 开放原子开源基金会 | 金",
-      "url": "https://www.ithome.com/1/034/059.htm",
+      "id": "871cc719b3c6",
+      "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
+      "summary": "IT之家 11 月 29 日消息，谷歌 DeepMind 负责人科雷 · 卡武库奥卢（Koray Kavukcuoglu）在接受英国《金融时报》专访时表示，DeepMind 近期模型能力跃升与发布节奏加快， 得益于递归式自我改进技术 （IT之家注：即允许 AI 系统自我升级的技术）的进展。他同时强调，为防范人工智能失控风险， 谷歌不会完全放弃人类监督 。 “人工智能可能是我们这个时代最重要的技术…… 谷歌正在全力推进，”卡武库奥卢以此驳斥了外界关于谷歌已放弃赶超竞争对手的猜测。“公司的重心始终在于技术前沿，这一点我们从未动摇。” 在具体产品方面，卡武库奥卢表示最令他鼓舞的是中端模型 Neon —— 该模型在价格与性能之间找到了“最佳",
+      "url": "https://www.ithome.com/1/034/132.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-29T01:37:58.000Z",
-      "category": "Agent",
+      "publishedAt": "2026-11-29T07:23:45.000Z",
+      "category": "模型发布",
       "keywordHits": [
         "ai",
-        "agent"
+        "人工智能",
+        "模型",
+        "gemini"
       ],
       "primary": false,
       "sources": [
@@ -2084,12 +3229,44 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/034/059.htm"
+          "url": "https://www.ithome.com/1/034/132.htm"
         }
       ],
       "sourceWeight": 18,
-      "score": 44,
+      "score": 42,
       "level": "正在升温"
+    },
+    {
+      "id": "9e16928422f2",
+      "title": "One Core Update Ends, Another&#8217;s Due &#038; A &#8216;Goodbye SEO&#8217; Post – SEO Pulse via @sejournal, @MattGSouthern",
+      "summary": "This week’s SEO Pulse covers Google’s core updates and ranking feedback, Google-Agent access, WordPress’s shrinking share, and Salesforce’s take on SEO. The post One Core Update Ends, Another&#8217;s Due & A &#8216;Goodbye SEO&#8217; Post – SEO Pulse appeared first on Search Engine Journal .",
+      "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
+      "author": "Matt G. Southern",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0,
+        "posts": 0
+      },
+      "publishedAt": "2026-11-28T13:00:00.000Z",
+      "category": "SEO",
+      "keywordHits": [
+        "agent",
+        "seo"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "search-engine-journal",
+          "name": "Search Engine Journal · SEO",
+          "platform": "media",
+          "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/"
+        }
+      ],
+      "sourceWeight": 24,
+      "score": 42,
+      "level": "正在升温",
+      "titleZh": "一个核心更新结束，另一个核心更新结束以及一篇“再见 SEO”帖子 – SEO Pulse 来自 @sejournal、@MattGSouthern",
+      "summaryZh": "本周的 SEO 脉搏涵盖了 Google 的核心更新和排名反馈、Google-Agent 访问、WordPress 份额的萎缩以及 Salesforce 对 SEO 的看法。一个核心更新结束，另一个核心更新结束以及“再见 SEO”的帖子 – SEO Pulse 首先出现在搜索引擎杂志上。"
     },
     {
       "id": "2dc49a10c8e2",
@@ -3094,60 +4271,38 @@
       "summaryZh": "气候模型集合及其不确定性估计对于评估风险和设计气候政策至关重要。然而，在评估新开发的人工智能气候模型时，评估不确定性往往次于诊断平均状态气候偏差和趋势。在这项工作中，我们进行了第一次系统的"
     },
     {
-      "id": "e4818d54c300",
-      "title": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降",
-      "summary": "IT之家 11 月 29 日消息，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在 27 日其个人公众号“冯骥 Yocar”发表了一篇名为《 后 AI 时代最重要的问题 》的长文。文章发出后，引发全网热议。 冯骥在文中提到，当资本可以直接拿电费去批发智力，它向普通人购买工时的必要性，便从根子上动摇了。 无论我们如何论证 AI 给普通人赋能，人类智力的总稀缺性，都大大下降了 。 他认为，AI 会给文娱内容行业带来空前的撕裂与两极分化：一面是旧时代的超级 IP 将拥有更强的马太效应（赢家通吃），一面是腰部从业者的利润微薄化乃至消失。 而 AI 的加速进化，正在掀起一场“我是不是已经没用了”的存在主义危机 。 这种痛感之所以如此剧",
-      "url": "https://www.ithome.com/1/034/049.htm",
-      "author": "",
+      "id": "b470de8fadce",
+      "title": "What SEOs Can Be Thankful For: 8 Wins To Celebrate In 2026 via @sejournal, @MattGSouthern",
+      "summary": "A Thanksgiving roundup of eight search changes from this year worth a thank-you, from AI visibility data and social reports to a back button policy. The post What SEOs Can Be Thankful For: 8 Wins To Celebrate In 2026 appeared first on Search Engine Journal .",
+      "url": "https://www.searchenginejournal.com/what-seos-can-be-thankful-for-2026/598921/",
+      "author": "Matt G. Southern",
       "engagement": {
         "upvotes": 0,
-        "comments": 0
+        "comments": 0,
+        "posts": 0
       },
-      "publishedAt": "2026-11-29T00:38:02.000Z",
-      "category": "其他",
+      "publishedAt": "2026-11-26T13:00:22.000Z",
+      "category": "SEO",
       "keywordHits": [
-        "ai"
+        "ai",
+        "ai visibility",
+        "seo",
+        "seos"
       ],
       "primary": false,
       "sources": [
         {
-          "id": "ithome",
-          "name": "IT之家",
+          "id": "search-engine-journal",
+          "name": "Search Engine Journal · SEO",
           "platform": "media",
-          "url": "https://www.ithome.com/1/034/049.htm"
+          "url": "https://www.searchenginejournal.com/what-seos-can-be-thankful-for-2026/598921/"
         }
       ],
-      "sourceWeight": 18,
+      "sourceWeight": 24,
       "score": 41,
-      "level": "正在升温"
-    },
-    {
-      "id": "d645866123d7",
-      "title": "南京发布鸿蒙智能体三年行动计划：2028 年营收破千亿，集聚企业超 100 家",
-      "summary": "IT之家 11 月 28 日消息，《科创板日报》今日报道，南京市今日发布《开源鸿蒙智能体发展行动计划（2026—2028 年）》，部署九项重点任务，涵盖鸿蒙智能体产品发展、生态企业培育、公共服务体系完善、产业园区建设、特色 OPC 社区打造、安全可信技术支撑体系构建、标杆场景打造及人才体系培育等。 按照该行动计划，目标到 2028 年，打造标杆场景超 10 个，集聚生态企业超 100 家， 企业营收规模超 1000 亿元 ，建成全国领先的鸿蒙智能体创新高地。 IT之家注意到，11 月 28 日，2026 开源鸿蒙技术大会在南京举行。华为公司常务董事、终端 BG 董事长余承东视频致辞称，开源鸿蒙已经走进千家万户，赋能千行万业。华为公司",
-      "url": "https://www.ithome.com/1/033/920.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-28T08:15:41.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "智能体"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/920.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 41,
-      "level": "正在升温"
+      "level": "正在升温",
+      "titleZh": "SEO 值得庆幸的事情：2026 年庆祝 8 场胜利（@sejournal、@MattGSouthern）",
+      "summaryZh": "感恩节总结了今年以来的八项搜索变化，从人工智能可见性数据和社交报告到后退按钮政策，值得一提。 SEO 值得庆幸的事情：2026 年值得庆祝的 8 场胜利一文首先出现在《搜索引擎杂志》上。"
     },
     {
       "id": "6a0a50b5064a",
@@ -3213,6 +4368,36 @@
       "summaryZh": "本周：人工智能可见性、营销衡量、社交购物、产品数据、亚马逊广告、银行支付、海关描述、代理运输等。新电子商务工具：2026 年 11 月 24 日首先出现在实用电子商务上。"
     },
     {
+      "id": "a1210d76cfb0",
+      "title": "张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的",
+      "summary": "IT之家 11 月 29 日消息，在 28 日的“2026 关注流舞蹈盛典”活动中，搜狐创始人、董事局主席兼 CEO 张朝阳回应了搜狐不做大模型的选择。他坦言，2022 年大模型取得新技术突破之后，所有企业都在进入， 庆幸当时没有进场 。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。 张朝阳进一步说道：“看到国内外大模型行业的巨额算力投入，我们看起来是有点后怕， 这个钱是烧不完的 。” 另一方面，张朝阳依然看好 AI 技术本身的前景，认为其能够 帮助人类解决诸多问题 。然而，至于投资是否过热及“淘金热”能否赚到钱，又是另一回事。“有人直接下场淘金，有人为淘金者提供铲子，还有人为他们提供水和食物，最终赚到钱的未必是",
+      "url": "https://www.ithome.com/1/034/083.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-29T04:22:44.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "ai",
+        "大模型",
+        "模型"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/083.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 39,
+      "level": "正在升温"
+    },
+    {
       "id": "d1fa49c5ecfd",
       "title": "俄罗斯 AI 模型续写果戈理《死魂灵》第二卷，读者反应不一",
       "summary": "IT之家 11 月 28 日消息，1852 年，俄国作家尼古拉 · 果戈理因精神崩溃，将未完成的小说《死魂灵》部分手稿投入火中，几天之后，果戈理与世长辞。《死魂灵》至今仍被视为俄罗斯文学杰作，但果戈理始终没能完成全书。原计划中的三卷， 最终只有一卷完整留存 。 据路透社 27 日报道，由俄罗斯金融与科技集团 Sber 开发的 AI 模型 GigaChat，为被果戈理烧毁的第二卷 生成了一个续写版本 。这项大胆实验试图回答一个问题：人工智能能否真正捕捉伟大作家的创作风格与文学神韵？ 新书《死魂灵：复活》引起了部分读者的兴趣，却没有得到评论界的认可。这项实验汇集了语言学家、工程师和历史学家。项目负责人弗拉季斯拉夫 · 奥特罗申科透露，团",
@@ -3266,66 +4451,6 @@
           "name": "IT之家",
           "platform": "media",
           "url": "https://www.ithome.com/1/033/833.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 39,
-      "level": "正在升温"
-    },
-    {
-      "id": "d8d32c5f9c02",
-      "title": "支付宝新任总裁吴敏芝任后首次公开亮相：AI 已从能对话走向会办事，所有产品和场景都值得重做一遍",
-      "summary": "IT之家 11 月 27 日消息，据新浪科技今日报道，支付宝车载助手 3.0 发布会举行。会上，支付宝事业群总裁吴敏芝自上任以来首次公开亮相。 她表示，AI 已经走向了价值验证的下半场，它的价值不仅仅在于模型本身，而在于它能够真实的在应用场景中被兑现，带来增量的价值。 吴敏芝还表示：“我们看到，随着模型能力和智能体的发展，AI 已经从能对话走向了会办事， 所有的产品都值得再做一遍，所有的场景也值得再做一遍。 ” 她指出：“我们认为智能座舱将深度连接物理网络，这正是智能体座舱下一程的方向。当在智能座舱迈向下一个阶段时，我认为有两个东西是不可或缺的，那就是可靠可信的服务供给和支付能力，用户能不能相信 AI 技术需要有一个载体来承载。” ",
-      "url": "https://www.ithome.com/1/033/540.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T08:19:44.000Z",
-      "category": "模型发布",
-      "keywordHits": [
-        "ai",
-        "智能体",
-        "模型"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/540.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 39,
-      "level": "正在升温"
-    },
-    {
-      "id": "8a764749b6cc",
-      "title": "让 Hy4 flash 吐字提速 4.2 倍，腾讯混元开源新一代草稿模型 DFly2",
-      "summary": "IT之家 11 月 26 日消息，腾讯混元团队今日开源新一代草稿模型 DFly2。 官方表示，DFly2 不替换 Hy4 flash，作用更像是挂在旁边的加速组件， 可以在保持模型权重不变、输出不变的前提下，让模型吐字速度成倍提升 。 DFly2 专为 DSA 类稀疏注意力大模型和长上下文场景设计，适配 Hy4 flash 的权重及完整训练代码同步开源。 据介绍，DFly2 实现了： 同等训练条件下表现更优 ：Hy4 flash 在 19 个公开评测集上，DFly2 的接收长度与加速比整体优于 DFlash 与 DSpark，长文与 Agentic 优势更明显，平均加速比较 DSpark 分别高约 12% 与 30%， 单项最高提速",
-      "url": "https://www.ithome.com/1/032/929.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-26T08:26:38.000Z",
-      "category": "模型发布",
-      "keywordHits": [
-        "大模型",
-        "agent",
-        "模型"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/032/929.htm"
         }
       ],
       "sourceWeight": 18,
@@ -4466,6 +5591,39 @@
       "summaryZh": "归因异常何时可以证明更改医学成像训练集是合理的？我们将归因驱动的管理制定为三个可单独测试的主张：异常检测、危害性估计和干预效用。我们使用患者不相交、保留标识符的审核来测试第一个和第三个"
     },
     {
+      "id": "4c8ed6236f0b",
+      "title": "国内零售行业调研称近八成受访者所在企业已开展 AI 智能体应用",
+      "summary": "IT之家 11 月 27 日消息，中国连锁经营协会（CCFA）联合德勤中国 11 月 25 日发布《生成式人工智能零售业全景深化白皮书（2026）》（下称“报告”）。 报告指出， 近八成受访者所在企业已开展智能体应用 ，规模化仍是关键挑战。过去一年，随着大模型能力不断提升、智能体技术加速成熟，零售企业对生成式人工智能的探索正在从个人工具使用向企业级业务应用延伸。 23% 的受访者表示所在企业已规模化使用智能体； 56% 的受访者表示所在企业已开展小范围智能体应用试点； 12% 的受访者表示所在企业正处于调研评估阶段； 9% 的受访者表示所在企业已了解相关技术，但尚未开展探索。 调研显示，58% 的受访者认为生成式人工智能明显提升了业",
+      "url": "https://www.ithome.com/1/033/528.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T08:02:36.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "ai",
+        "人工智能",
+        "大模型",
+        "智能体",
+        "模型",
+        "生成式"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/528.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 38,
+      "level": "正在升温"
+    },
+    {
       "id": "954b23a28e50",
       "title": "AI Shopping Agents Bought A Fake Deal 37% Of The Time – Claude Opus Never Did via @sejournal, @slobodanmanic",
       "summary": "AI models flagged a deal as suspicious 315 times, bought the fake anyway 137 times, and never asked the shopper about the deal. The post AI Shopping Agents Bought A Fake Deal 37% Of The Time – Claude Opus Never Did appeared first on Search Engine Journal .",
@@ -4532,26 +5690,20 @@
       "summaryZh": "Google 解释了网站所有者和 SEO 如何识别合法的 Google-Agent 请求并防止安全系统阻止它们。 Google 发布 Google-Agent 爬虫指南一文首先出现在搜索引擎杂志上。"
     },
     {
-      "id": "8370a056bd91",
-      "title": "AI 大模型周榜：谷歌 Gemini 4 Neon 新登综合第 3，阿里 Qwen4-Max 智能体首秀第 18",
-      "summary": "IT之家 11 月 23 日消息，Arena（ arena.ai ）现已发布第 47 周（2026 年 11 月 16 日至 22 日）周榜。本周综合榜迎来三款重量级新模型首秀：谷歌 Gemini 4 Neon (High) 以 ELO 1513 分直接空降第 3 名，Anthropic Claude Fable 5.2 (Max) 以 1503 分入榜第 7 名，谷歌 Gemini 4 Hydrogen (High) 则以 1490 分并列第 18 名。 国产阵营方面，阿里 Qwen4-Max (xHigh) 在智能体榜首次亮相即拿下第 18 名，腾讯 Hy4 也同时出现在前端开发与智能体两个榜单中。整体来看，本周榜单被新模型入秀",
-      "url": "https://www.ithome.com/1/030/935.htm",
+      "id": "581bf4258c58",
+      "title": "优必选发布全新一代工业人形机器人 Walker S3，供应链全链条国产化率超 93%",
+      "summary": "IT之家 11 月 29 日消息，优必选今日发布全新一代工业人形机器人 Walker S3，号称“ 更轻、更快、更强壮、更聪明 ”。 据介绍，Walker S3 开箱即开工，部署效率提升 38%，自研拟人灵巧手运动精度提升 22%；身高 174cm，采用航空级轻量化材料，重 59.3kg（下降 14.29%），核心零部件大幅精简，线束数量下降 66%，螺丝数量减少 50%；全身 51 DoF，采用全新髋关节结构设计，支持 2 m/s 拟人行走。 Walker S3 算力提升 500%，达 2070 TOPS；由 VLA 大模型驱动，新任务适配效率提升超 50%；支持 9 目分布式全景矩阵，升级 3MP 双目立体视觉，识别精度提升 4",
+      "url": "https://www.ithome.com/1/034/100.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-23T08:00:44.000Z",
+      "publishedAt": "2026-11-29T06:53:53.000Z",
       "category": "模型发布",
       "keywordHits": [
-        "ai",
         "大模型",
-        "智能体",
-        "模型",
-        "anthropic",
-        "claude",
-        "gemini",
-        "qwen"
+        "模型"
       ],
       "primary": false,
       "sources": [
@@ -4559,31 +5711,28 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/030/935.htm"
+          "url": "https://www.ithome.com/1/034/100.htm"
         }
       ],
       "sourceWeight": 18,
-      "score": 38,
+      "score": 36,
       "level": "正在升温"
     },
     {
-      "id": "8b51b09550e6",
-      "title": "TML 发布循环 Transformer 模型 Inkling 2 Mini，多项表现在 100B 以内领先",
-      "summary": "IT之家 11 月 23 日消息，人工智能初创企业 Thinking Machines Lab (TML) 当地时间本月 20 日发布了 Inkling 2 Mini 模型。 该模型采用循环 Transformer 架构，拥有 24 层，分为四个 6 层模块，中间两个模块运行 3 次、首尾模块则各运行一次。其对专家节点进行了大幅剪枝，在层初始的 384 个中仅保留了最常用的 128 个。 整体来看，Inkling 2 Mini 是一个 26.4B-A3.4B 模型，考虑循环后每个词元有 5.4B 的激活权重。其 擅长智能体编程等依赖推理质量的任务 ，在 DeepSWE v1.1、SWE-bench Pro v2 Hard (51 t",
-      "url": "https://www.ithome.com/1/030/907.htm",
+      "id": "ac27c66fb108",
+      "title": "金山办公陈旺：WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万",
+      "summary": "IT之家 11 月 29 日消息，11 月 28 日，2026 开源鸿蒙技术大会在南京扬子江国际会议中心落幕。本次大会由开源鸿蒙项目群技术指导委员会（TSC）主办，华为承办，通过 1 场主论坛、20 场分论坛及创新成果展区，展示了开源鸿蒙在 AI Agent、具身智能、跨平台框架等前沿方向的最新进展。 ▲ 图源：OpenAtom OpenHarmony 开放原子开源基金会 金山办公研发总监陈旺带来《以性能突破与 AI 创新，助力办公体验再升级》实践报告。他还透露， 截至目前，WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万 。 ▲ 图源：OpenAtom OpenHarmony 开放原子开源基金会 | 金",
+      "url": "https://www.ithome.com/1/034/059.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-23T06:55:25.000Z",
-      "category": "模型发布",
+      "publishedAt": "2026-11-29T01:37:58.000Z",
+      "category": "Agent",
       "keywordHits": [
-        "人工智能",
-        "智能体",
-        "模型",
-        "推理",
-        "transformer"
+        "ai",
+        "agent"
       ],
       "primary": false,
       "sources": [
@@ -4591,11 +5740,11 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/030/907.htm"
+          "url": "https://www.ithome.com/1/034/059.htm"
         }
       ],
       "sourceWeight": 18,
-      "score": 38,
+      "score": 36,
       "level": "正在升温"
     },
     {
@@ -4860,151 +6009,6 @@
       "summaryZh": "谷歌将其 404 指南移至搜索中心，现在表示 410 的抓取频率通常较低，同时对这两种代码进行相同的索引处理。 Google 将 404 指南移至搜索中心并添加 410 抓取注释的帖子首先出现在搜索引擎杂志上。"
     },
     {
-      "id": "12aba80d90aa",
-      "title": "探索用 AI 在大银幕“复活”李小龙，其女儿李香凝称像是在走钢丝",
-      "summary": "IT之家 11 月 27 日消息，据新浪电影今日报道，李小龙女儿李香凝在新加坡金狮大赏“人工智能时代下的华语电影”论坛上提到，近年越来越多人提出，是否可以用 AI 技术让李小龙的形象重返大银幕，她也一直在思考怎样应对是合适的。随后武贝导演透露，因为李小龙先生留下了大量清晰影像， 他现在已经在与李香凝一起，探索一些用技术手段让李小龙先生在大银幕“复活”的可能性 。 图源：Pexels 李香凝：“当某个东西 100% 由 AIGC 生成时，确实会让人觉得缺乏灵魂，缺失了某种生命力。我认为我们需要找到方法让人类与 AI 进行互动，打造出好的艺术作品。话虽如此，我认为那些仅仅想利用它来最大化利润的人缺乏长远的眼光。 我们需要确保人的参与，这",
-      "url": "https://www.ithome.com/1/033/612.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T09:12:50.000Z",
-      "category": "其他",
-      "keywordHits": [
-        "ai",
-        "人工智能"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/612.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 36,
-      "level": "正在升温"
-    },
-    {
-      "id": "036fc8e2f8ae",
-      "title": "卡巴斯基 CEO 警告：AI 短期内未必毁灭人类，但正成为黑客新武器",
-      "summary": "IT之家 11 月 27 日消息，网络安全公司卡巴斯基创始人兼首席执行官尤金 · 卡巴斯基（Eugene Kaspersky）表示，AI 在短期内不会像科幻电影那样毁灭或统治人类， 但它正在成为网络攻击的重要工具，其带来的安全风险已远超此前预期。 IT之家援引 Expert Publishing 报道，他特别警告，随着智能体 AI 的普及，攻击者可以赋予 AI 足够权限，让其自主执行一系列网络攻击操作，从而导致传统防御体系面临更大压力。 卡巴斯基称，他曾预测 AI 辅助网络攻击会在 5 年后显著增多，但现实的发展速度远超预期：相关能力在不到两年内便已出现。如今 AI 智能体已被用于协助网络犯罪分子开发更复杂、更具针对性的恶意软件，攻",
-      "url": "https://www.ithome.com/1/033/532.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T08:05:55.000Z",
-      "category": "Agent",
-      "keywordHits": [
-        "ai",
-        "智能体"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/532.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 36,
-      "level": "正在升温"
-    },
-    {
-      "id": "0487c5de27fa",
-      "title": "海康威视称“取消大小周遭员工抵制”报道不属实：公司反对以在岗时间替代价值贡献的无效“内卷”",
-      "summary": "IT之家 11 月 27 日消息，据 Vista 看天下今日报道，海康威视近日下发全员通知，将取消原有的 996（大小周）工作模式，试行新的 965 工作新规。 报道称该事件引发大量内部争议 ，多位海康威视内部人员直言，早晚餐补没了，员工称每月少 3,000 元。 截至IT之家发文，“海康威视取消大小周遭员工抵制”话题已登顶微博热搜。 对此，海康威视回应上海证券报称，此报道不属实。海康威视持续努力营造良好的职场环境， 反对以在岗时间替代价值贡献的无效“内卷” 。 海康威视称， 一方面，公司坚持“反内卷”、追求有效益的增长 ：通过文搜等大模型技术应用，既提升了解决问题的效率，也开辟了用新技术破解“老大难”痛点的新增长点；通过观澜编码技",
-      "url": "https://www.ithome.com/1/033/469.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T07:15:41.000Z",
-      "category": "模型发布",
-      "keywordHits": [
-        "大模型",
-        "模型"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/469.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 36,
-      "level": "正在升温"
-    },
-    {
-      "id": "e5d7809c78d5",
-      "title": "梅赛德斯-奔驰：Momenta R7 世界模型、全新 AI 智能座舱 2027 年覆盖更多燃油车型",
-      "summary": "IT之家 11 月 27 日消息，2026 广州车展今日开幕，梅赛德斯-奔驰公布辅助驾驶、AI 智能座舱更多消息。 据其介绍， 梅赛德斯-奔驰是首批实现 Momenta R7 世界模型上车 、首个实现“车位到车位”能力的豪华品牌。奔驰与 Momenta 共创的城区及高速领航辅助驾驶系统，融合世界模型与强化学习能力，场景能力提升 3 至 5 倍。 奔驰是 Momenta 合作车企中 路测覆盖城市最多的品牌 ，数量远超行业标准，辅助驾驶体验安心可靠。针对燃油车型特性，奔驰对起步响应、水冷散热等进行特殊优化，确保 “无论油电，都很智能” 。 R7 世界模型“车位到车位”上车计划： 2026 年首批搭载车型包括全新奔驰纯电 GLC、纯电 C",
-      "url": "https://www.ithome.com/1/033/382.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T06:52:14.000Z",
-      "category": "模型发布",
-      "keywordHits": [
-        "ai",
-        "模型"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/382.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 36,
-      "level": "正在升温"
-    },
-    {
-      "id": "3a04b44bda84",
-      "title": "The Missing Step In Prompt Tracking Was Written Down In 1995 via @sejournal, @DuaneForrester",
-      "summary": "Competency questions, a 30-year-old knowledge engineering method, define which questions matter and what a correct answer is. The post The Missing Step In Prompt Tracking Was Written Down In 1995 appeared first on Search Engine Journal .",
-      "url": "https://www.searchenginejournal.com/the-missing-step-in-prompt-tracking-was-written-down-in-1995/598461/",
-      "author": "Duane Forrester",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0,
-        "posts": 0
-      },
-      "publishedAt": "2026-11-26T15:00:36.000Z",
-      "category": "SEO",
-      "keywordHits": [],
-      "primary": false,
-      "sources": [
-        {
-          "id": "search-engine-journal",
-          "name": "Search Engine Journal · SEO",
-          "platform": "media",
-          "url": "https://www.searchenginejournal.com/the-missing-step-in-prompt-tracking-was-written-down-in-1995/598461/"
-        }
-      ],
-      "sourceWeight": 24,
-      "score": 36,
-      "level": "正在升温",
-      "titleZh": "1995 年，@sejournal、@DuaneForrester 写下了提示跟踪中缺失的步骤",
-      "summaryZh": "能力问题是一种已有 30 年历史的知识工程方法，它定义了哪些问题重要以及正确答案是什么。 1995 年，“提示跟踪中缺失的一步被写下来”一文首先出现在搜索引擎杂志上。"
-    },
-    {
       "id": "28a6e1d466d3",
       "title": "微软纳德拉：自研 AI 落后 3~6 个月没关系，“量大管饱”才是硬道理",
       "summary": "IT之家 11 月 26 日消息，在《纽约时报》DealBook 峰会上，微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）表示，微软自研 AI 模型落后 3~6 个月没关系， 重点是性价比高，“量大管饱”才是硬道理。 在峰会期间，纳德拉强调微软自研 MAI 系列模型在发布时，从未奔着击败 OpenAI 或 Anthropic 的前沿模型而去。在他看来，只要模型性能足够接近，而训练和运行成本显著更低， 落后 3 到 6 个月反而是“非常好的位置”。 纳德拉称，微软自研的 MAI 模型可以在仅使用竞争对手百分之五到百分之二十计算资源的情况下，实现接近前沿模型的水平。他强调，AI 竞争的关键不是单纯追求“最聪明”， 更看“每",
@@ -5193,36 +6197,172 @@
       "summaryZh": "人工智能平台现在推动购买决策，而不仅仅是可见性。测试您的电子商务网站的人工智能访问帖子首先出现在实用电子商务上。"
     },
     {
-      "id": "601ea4d884af",
-      "title": "B2B and D2C Ecommerce for Beauty Brands",
-      "summary": "The two audiences feed each other. Professional usage encourages consumers, and consumer sales build awareness among professionals. The post B2B and D2C Ecommerce for Beauty Brands appeared first on Practical Ecommerce .",
-      "url": "https://www.practicalecommerce.com/b2b-and-d2c-ecommerce-for-beauty-brands",
-      "author": "Oksana Tsvigun",
+      "id": "994fc69b6336",
+      "title": "江波龙：公司企业级存储产品已导入头部互联网企业供应链体系",
+      "summary": "IT之家 11 月 29 日消息，江波龙前天在深交所互动易平台透露，公司企业级存储产品已导入头部互联网企业的供应链体系中， 客户涵盖运营商、互联网企业、服务器厂商等 。 江波龙还表示，公司存储产品已广泛应用于端侧 AI 设备，并与多家知名智能终端企业达成长期合作。 IT之家注：江波龙是一家主营半导体存储应用产品的研发、设计、封装测试、生产制造与销售的股份有限公司。覆盖嵌入式存储、固态硬盘、移动存储及内存条四大产品线，旗下拥有 FORESEE 与 Lexar（雷克沙）品牌。",
+      "url": "https://www.ithome.com/1/034/128.htm",
+      "author": "",
       "engagement": {
         "upvotes": 0,
-        "comments": 0,
-        "posts": 0
+        "comments": 0
       },
-      "publishedAt": "2026-11-22T15:10:58.000Z",
-      "category": "独立站",
+      "publishedAt": "2026-11-29T07:15:34.000Z",
+      "category": "其他",
       "keywordHits": [
-        "d2c",
-        "ecommerce"
+        "ai"
       ],
       "primary": false,
       "sources": [
         {
-          "id": "practical-ecommerce",
-          "name": "Practical Ecommerce",
+          "id": "ithome",
+          "name": "IT之家",
           "platform": "media",
-          "url": "https://www.practicalecommerce.com/b2b-and-d2c-ecommerce-for-beauty-brands"
+          "url": "https://www.ithome.com/1/034/128.htm"
         }
       ],
-      "sourceWeight": 24,
-      "score": 35,
-      "level": "正在升温",
-      "titleZh": "美容品牌 B2B 和 D2C 电子商务",
-      "summaryZh": "两个观众互相喂食。专业使用会鼓励消费者，消费者销售会在专业人士中建立意识。美容品牌 B2B 和 D2C 电子商务一文首先出现在实用电子商务上。"
+      "sourceWeight": 18,
+      "score": 33,
+      "level": "仅记录"
+    },
+    {
+      "id": "ed595447a835",
+      "title": "腾讯官宣明日发布 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”",
+      "summary": "IT之家 11 月 29 日消息，腾讯今日宣布，将于 11 月 30 日 10:00 发布腾讯 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”。 直播中，多位鹅厂员工将现场挑战不用键盘工作的一天，写周报、做策划、写邮件、用 AI 编程…… 只靠一张嘴，究竟能完成多少工作？ 据IT之家此前报道，腾讯 Chatterfly 输入法在今年 9 月就已开启内测，支持 macOS 和 Windows 系统，后续又发布了安卓版本，iOS 版本目前仍显示为即将发布。 官网显示，Chatterfly 除了将语音变成文字外， 还能理解上下文 ，识别不同的意图和场景，还能听懂用户的需求， 帮用户执行任务 。",
+      "url": "https://www.ithome.com/1/034/109.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-29T07:03:47.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/109.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 33,
+      "level": "仅记录"
+    },
+    {
+      "id": "7b5a74e79feb",
+      "title": "马斯克再谈 SpaceX 算力对外租赁，嘲讽对手是“伪超大规模厂商”",
+      "summary": "IT之家 11 月 29 日消息，当地时间 28 日，据外媒 Wccftech 报道，过去几天，埃隆 · 马斯克多次声称，Anthropic 打算从 SpaceX 租用更多算力。但 SemiAnalysis 机构研究部门近期发布的一份简报，对这一说法提出了直接质疑。 面对外界质疑，马斯克不仅没有收回此前的说法，还进一步透露，谷歌同样有意增加从 SpaceX 租用的算力。他还借机 嘲讽其他超大规模云服务商动作迟缓 ，称他们与其叫作超大规模云服务商，不如称为“伪超大规模厂商”（hyposcalers）。 本月早些时候，Anthropic 高管在与卖方分析师的一次会议上直言，公司与 SpaceX 的算力租赁协议不会延续至明年年中之后。 这",
+      "url": "https://www.ithome.com/1/034/103.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-29T07:01:59.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "anthropic"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/103.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 33,
+      "level": "仅记录"
+    },
+    {
+      "id": "5c66766a15ae",
+      "title": "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划",
+      "summary": "IT之家 11 月 29 日消息，2026 开源鸿蒙技术大会昨日在南京举行。据爱玛电动车官方公众号消息，爱玛科技与全球智慧物联网联盟（GIIC）、华为终端，三方联合签署合作备忘录，正式加入“鸿图计划” ，启动开源鸿蒙在爱玛科技产品端的规模化搭载计划 。 ▲ 图源：爱玛电动车官方公众号 据介绍， 双方将围绕开源鸿蒙在两轮车整车智能化方向开展合作探索 。继安博会之后，爱玛黑翼旗舰新品在本次技术大会上再度公开亮相。其中，爱玛黑翼旗舰新品的部分版本， 搭载上海海思 AI 视觉芯片、拥有行业首个 AI 纯视觉辅助驾驶系统、并行业率先搭载 HUAWEI HiCar 互联 。 ▲ 图源：爱玛电动车官方公众号 | 搭载开源鸿蒙系统的爱玛黑翼旗舰新品",
+      "url": "https://www.ithome.com/1/034/076.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-29T03:11:25.000Z",
+      "category": "新产品",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/076.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 33,
+      "level": "仅记录"
+    },
+    {
+      "id": "e4818d54c300",
+      "title": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降",
+      "summary": "IT之家 11 月 29 日消息，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在 27 日其个人公众号“冯骥 Yocar”发表了一篇名为《 后 AI 时代最重要的问题 》的长文。文章发出后，引发全网热议。 冯骥在文中提到，当资本可以直接拿电费去批发智力，它向普通人购买工时的必要性，便从根子上动摇了。 无论我们如何论证 AI 给普通人赋能，人类智力的总稀缺性，都大大下降了 。 他认为，AI 会给文娱内容行业带来空前的撕裂与两极分化：一面是旧时代的超级 IP 将拥有更强的马太效应（赢家通吃），一面是腰部从业者的利润微薄化乃至消失。 而 AI 的加速进化，正在掀起一场“我是不是已经没用了”的存在主义危机 。 这种痛感之所以如此剧",
+      "url": "https://www.ithome.com/1/034/049.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-29T00:38:02.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/034/049.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 33,
+      "level": "仅记录"
+    },
+    {
+      "id": "d645866123d7",
+      "title": "南京发布鸿蒙智能体三年行动计划：2028 年营收破千亿，集聚企业超 100 家",
+      "summary": "IT之家 11 月 28 日消息，《科创板日报》今日报道，南京市今日发布《开源鸿蒙智能体发展行动计划（2026—2028 年）》，部署九项重点任务，涵盖鸿蒙智能体产品发展、生态企业培育、公共服务体系完善、产业园区建设、特色 OPC 社区打造、安全可信技术支撑体系构建、标杆场景打造及人才体系培育等。 按照该行动计划，目标到 2028 年，打造标杆场景超 10 个，集聚生态企业超 100 家， 企业营收规模超 1000 亿元 ，建成全国领先的鸿蒙智能体创新高地。 IT之家注意到，11 月 28 日，2026 开源鸿蒙技术大会在南京举行。华为公司常务董事、终端 BG 董事长余承东视频致辞称，开源鸿蒙已经走进千家万户，赋能千行万业。华为公司",
+      "url": "https://www.ithome.com/1/033/920.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-28T08:15:41.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "智能体"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/920.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 33,
+      "level": "仅记录"
     },
     {
       "id": "67c64c17df6a",
@@ -5421,326 +6561,20 @@
       "level": "仅记录"
     },
     {
-      "id": "6533cec9dfee",
-      "title": "美团 2026 财年第三财季归母净利润 20.7 亿元，同比扭亏为盈",
-      "summary": "IT之家 11 月 27 日消息，美团今日发布 2026 财年（2026 年 1 月～2026 年 12 月）第三财季（2026 年 7 月～2026 年 9 月）报告： 营业总收入 ：1155.56 亿元，同比增长 21.6%，环比增长 10.4% 毛利润 ：376.84 亿元，同比增长 52.2%，环比增长 7.38% 毛利率 ：32.61%，同比增长 6.57 个百分点，环比下降 0.93 个百分点 归母净利润 ：20.7 亿元，同比扭亏为盈，环比下降 3.93% 经营现金流 ：47.84 亿元 资产负债率 ：56.13% AI 解读 本季度美团营收与经调整净利润均超出市场一致预期，盈利修复力度强于机构预期，成功实现同比扭亏为",
-      "url": "https://www.ithome.com/1/033/545.htm",
+      "id": "d8d32c5f9c02",
+      "title": "支付宝新任总裁吴敏芝任后首次公开亮相：AI 已从能对话走向会办事，所有产品和场景都值得重做一遍",
+      "summary": "IT之家 11 月 27 日消息，据新浪科技今日报道，支付宝车载助手 3.0 发布会举行。会上，支付宝事业群总裁吴敏芝自上任以来首次公开亮相。 她表示，AI 已经走向了价值验证的下半场，它的价值不仅仅在于模型本身，而在于它能够真实的在应用场景中被兑现，带来增量的价值。 吴敏芝还表示：“我们看到，随着模型能力和智能体的发展，AI 已经从能对话走向了会办事， 所有的产品都值得再做一遍，所有的场景也值得再做一遍。 ” 她指出：“我们认为智能座舱将深度连接物理网络，这正是智能体座舱下一程的方向。当在智能座舱迈向下一个阶段时，我认为有两个东西是不可或缺的，那就是可靠可信的服务供给和支付能力，用户能不能相信 AI 技术需要有一个载体来承载。” ",
+      "url": "https://www.ithome.com/1/033/540.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-27T08:33:24.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "ai"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/545.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "62a06beb375b",
-      "title": "小米推出 REDMI 电视 A55 2027 一级能效版：4K 165Hz、内置小爱同学 AI 助手，1599 元",
-      "summary": "IT之家 11 月 27 日消息，小米现已在有品上架 REDMI 电视 A55 2027 一级能效版（ 点此访问 ），该机为 4K 165Hz 规格，定价为 1999 元，首发价 1599 元。 该机采用黑色窄边框设计，匹配一块 3840×2160 分辨率 165Hz 直下式背光面板，支持 4K 60Hz MEMC 运动补偿。机身底部两侧设有扬声器开孔，内置 2×10W（Max 12W）立体声双扬声器及低音双风管。 该机搭载五核 A55 处理器，配 1.5GB RAM 与 32GB 存储空间，支持 Wi-Fi 6、蓝牙 5.4。提供双 HDMI 2.0、双 USB-A 2.0 以及 AV、以太网、S/PDIF 等接口。 该机运行小米",
-      "url": "https://www.ithome.com/1/033/542.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T08:23:06.000Z",
-      "category": "其他",
-      "keywordHits": [
-        "ai"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/542.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "b03c1a3bacf0",
-      "title": "Ubuntu 新桌面启动器曝光：找应用、找文件、问 AI 一站完成",
-      "summary": "IT之家 11 月 27 日消息，Canonical 于 11 月 25 日发布帖子，表示在为 Ubuntu 开发全新的桌面启动器， 计划在同一个界面中整合应用启动、文件搜索以及可选的 AI 辅助功能。 首个可用的功能版本预计于 2027 年 1 月发布，届时 Canonical 也将公布相关技术架构细节。 设计理念方面，IT之家援引帖子内容，Canonical 希望在更直接的口入中集成“找应用、找文件、问问题”等日常操作。用户既可以通过键盘快速启动应用、查找文件，也可以使用语音输入完成部分操作。 在 AI 功能方面，Canonical 明确表示其不会成为强制选项。用户可以选择完全关闭 AI，把该启动器当作普通桌面启动器使用；只有主",
-      "url": "https://www.ithome.com/1/033/525.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T07:54:48.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "ai"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/525.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "650d36f2d869",
-      "title": "漫步者推出 HECATE G2 MAX 无线版头戴式电竞耳机：60mm 动圈、2000mAh 电池，199 元",
-      "summary": "IT之家 11 月 27 日消息，漫步者现已在京东上架 HECATE G2 MAX 无线版头戴式电竞耳机，定价为 221 元，首发价 199 元。 京东 漫步者 HECATE G2 MAX 无线版 199 元 直达链接 该耳机提供三种配色可选，整体重量 260g，耳机采用铝合金头梁与耐水解蛋白皮耳罩，匹配 2.5D 转轴，支持 37.5° 夹角、20° 水平摆动及 9 档调节。 该耳机搭载 60mm PEN 振膜单元，获 Hi-Res 认证。支持 THX 空间音效、7.1.4 声道定位、AI 降噪、EQ 调节。内置四款主流 FPS 游戏频响曲线。耳机内置 2000mAh 电池，在 50% 音量下蓝牙续航约 252 小时，2.4G 模",
-      "url": "https://www.ithome.com/1/033/523.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T07:50:44.000Z",
-      "category": "其他",
-      "keywordHits": [
-        "ai"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/523.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "4c5a331dc11e",
-      "title": "间接投资 DeepSeek 后，知乎官宣与 DeepSeek 展开内容合作",
-      "summary": "IT之家 11 月 27 日消息，知乎今日宣布与 DeepSeek 展开内容合作，知乎将通过数据开放平台，为 DeepSeek 提供社区问答、文章、热榜与话题讨论等内容的检索能力，覆盖科技、科学、职场、生活、教育、财经等多元领域。 据介绍， 合作覆盖 DeepSeek 网页端与移动端 。当相关知乎内容被检索并用于回答时，用户可在参考资料中查看知乎来源标识、内容标题、摘要及创作者信息，并一键跳转至知乎阅读原文。 据IT之家此前报道，11 月 23 日，知乎发布自愿公告，宣布知乎参投的天津砺思星深股权投资合伙企业已通过中间主体间接投资 DeepSeek， 取得低个位数百分比股权 。 知乎 CEO 周源在财报后的电话会议中回应称：“这是一",
-      "url": "https://www.ithome.com/1/033/522.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T07:44:44.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "deepseek"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/522.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "0f0da406f339",
-      "title": "荣耀推出 Earbuds S3 耳机：49 小时综合续航，299 元",
-      "summary": "IT之家 11 月 27 日消息，荣耀今日宣布 Earbuds S3 耳机开售，目前在荣耀商城、荣耀体验店、授权零售门店有售， 售价 299 元 。 这款耳机单耳重 4.2g，搭载 13mm 驱动单元，支持 AI 降噪；综合续航 49 小时，单次播放可达 9 小时；耳机充电 10 分钟，可享 3 小时音乐。 这款耳机采用蓝牙 6.0，支持多端连接，可在手机、平板、PC 之间无缝流转；支持 AI 录音功能，支持实时转写与翻译。 IT之家附主要参数如下：",
-      "url": "https://www.ithome.com/1/033/506.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T07:27:45.000Z",
+      "publishedAt": "2026-11-27T08:19:44.000Z",
       "category": "模型发布",
       "keywordHits": [
-        "ai"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/506.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "035dd10dac50",
-      "title": "史上最严重内存短缺：全球买家开启疯狂扫货，部分厂商连 5 颗芯片小批量也抢着买",
-      "summary": "IT之家 11 月 27 日消息，华尔街日报于 11 月 25 日发布博文，报道称伴随着全球 AI 数据中心快速扩张，大幅挤占各类电子产品所需的内存供应， 导致全球内存芯片市场出现“人类史上最严重的供应短缺”。 内存芯片的收入增长正在明显跑赢其他半导体类别，包括负责运算处理的芯片和电源管理芯片 报道指出内存芯片行业素来呈现周期性起伏，过剩与短缺交替出现。但这一轮供应紧张尤为突出：三星电子、SK 海力士及美国美光科技等主要厂商，均难以在短期内快速扩充产能。 市场研究机构 Counterpoint 预计，今年至 2028 年间，DRAM 行业整体产能将增长约 50%；不过，由于新建工厂从建设到投产需要时间，芯片短缺预计至少持续至 202",
-      "url": "https://www.ithome.com/1/033/503.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T07:25:44.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "ai"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/503.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "2cdedf7a800c",
-      "title": "安全公司曝光黑客将窃密木马藏入动态壁纸应用，通过 Meta 广告平台分发以实现定向投毒",
-      "summary": "IT之家 11 月 27 日消息，网络安全公司 Bitdefender 发文，透露有黑客将信息窃取木马 SYS01 打包进 Lively Wallpapers 、 Wallpaper Engine 等动态壁纸应用，之后在 Meta Ads 平台利用竞价排名方式刊载广告分发这些夹带私货的应用，以此暗中窃取用户个人信息。 Bitdefender 拆包发现，SYS01 木马能够在用户的 Chrome、Firefox 等浏览器中安装恶意插件，同时禁用开发者工具和安全问题报告功能，之后便会持续潜伏搜集用户浏览器会话 Cookie、读取用户 Gmail 和 Outlook 邮箱中的近期邮件，将此类内容发送给攻击者。 针对这一攻击活动，Bitde",
-      "url": "https://www.ithome.com/1/033/422.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T07:03:17.000Z",
-      "category": "Skills 生态",
-      "keywordHits": [
-        "插件"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/422.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "43bf1f6f15fc",
-      "title": "一个标签页曾吃掉 8.4GB 内存：谷歌称已修复 Chrome 浏览器 Gemini 吃内存问题",
-      "summary": "IT之家 11 月 27 日消息，科技媒体 Android Headline 昨日（11 月 26 日）发布博文，报道称 针对 Gemini 网页应用在 Chrome 浏览器中长期占用过高内存的问题 ，谷歌回应表示相关修复已经上线。 报道称在 Reddit 和 Chromium 问题追踪平台上，多名用户报告 Gemini 标签页的内存占用可达 6.4GB，最高甚至达到 8.4GB。 一份 2025 年 12 月的 Chromium 报告显示，一个未登录的 Gemini 会话内存占用从 100MB 增至 1.3GB，同时页面元素数量达到 85,621 个。另有用户发现，即使只是一段包含 5 条消息并附带 PDF 文件的简短对话，内存占",
-      "url": "https://www.ithome.com/1/033/416.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T07:01:50.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "gemini"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/416.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "0d00bffa0fe0",
-      "title": "东风本田曹东杰：未来两年将投放 6 款以上全新产品，动力形式涵盖燃油、混动、插混和纯电",
-      "summary": "IT之家 11 月 27 日消息，据界面新闻报道，东风本田汽车有限公司执行副总经理曹东杰在接受采访时表示，未来两年（2027 年和 2028 年），东风本田将陆续投放 6 款以上的全新产品， 动力形式涵盖燃油、混动、插混和纯电 。 谈及公司未来的整体规划，曹东杰表示，将分三个阶段推进新战略。 第一阶段 ，集中精力稳住现有燃油车基盘，继续做好 CR-V、HR-V、英仕派、思域等主力油车产品。 第二阶段 ，实现二次转型，公司将结合本田、东风以及智能化科技公司的优势，把更具竞争力的产品快速推向市场。 第三阶段 ，希望未来中国成功的商品能够走向全球市场，借助渠道优势实现海外拓展。 据IT之家此前报道， 东风本田 2026 年 10 月终端销",
-      "url": "https://www.ithome.com/1/033/385.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-27T06:53:06.000Z",
-      "category": "新产品",
-      "keywordHits": [
-        "新产品"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/385.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "9003f3ca5c21",
-      "title": "沃尔沃把人形机器人送进工厂：先学干活，明年年中正式上岗",
-      "summary": "IT之家 11 月 26 日消息，沃尔沃汽车希望用人形机器人取代部分工厂工人，这些机器人能够做那些重复性高、体力消耗大的活儿，而且它们不会抱怨腰疼。 为了实现这个目标，这家车企已经把首批 Aeon 机器人运进了位于比利时根特的工厂，目前由工作人员带着它们学习各种任务。沃尔沃表示，目标是让机器人为员工分担重复性和“在人体工学上具有挑战的工作”。 固定式机械臂在汽车工厂里已经用了几十年，但如今一些品牌开始投入大量时间和资金，研发由人工智能驱动、能处理零件位置并不总是完全固定的任务的机器人。业内所称的“取放”类工作，正逐步交给机器人。特斯拉、通用汽车、福特和 Rivian 都在慢慢把复杂的机器人部署到自家工厂。 沃尔沃也不例外。这家瑞典车",
-      "url": "https://www.ithome.com/1/032/939.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-26T08:52:18.000Z",
-      "category": "其他",
-      "keywordHits": [
-        "人工智能"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/032/939.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "0f6c8d19d795",
-      "title": "黑客借微软应用商店分发恶意应用，微软被指以未违反条款为由拒绝下架",
-      "summary": "IT之家 11 月 26 日消息，据 Neowin 报道，网络攻击者最常用的社会工程学手段之一，就是仿冒正规网站或服务。 网络安全公司 eSentire 近期发现一个恶意软件投放活动，黑客哄骗用户下载自认为是微软截图工具的程序。然而用户从虚假下载站拿到的安装包，实际会引导安装一款名叫安装助手（Setup Assistant）的应用，而这款应用就上架在真实的微软应用商店内。 IT之家注意到，从该应用商店页面截图以及 eSentire 的分析来看，攻击者并没有在页面包装上花太多心思。整体观感非常像速成产物，界面风格就像是直接给了大语言模型一句提示词，一键生成出来的应用或网页。应用描述同样粗制滥造，毫无巧思。 值得注意的是，这个安装助手本",
-      "url": "https://www.ithome.com/1/032/932.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-26T08:34:22.000Z",
-      "category": "模型发布",
-      "keywordHits": [
+        "ai",
+        "智能体",
         "模型"
       ],
       "primary": false,
@@ -5749,27 +6583,29 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/032/932.htm"
+          "url": "https://www.ithome.com/1/033/540.htm"
         }
       ],
       "sourceWeight": 18,
-      "score": 33,
+      "score": 32,
       "level": "仅记录"
     },
     {
-      "id": "01a6f2852bb8",
-      "title": "广东：按需有序开展词元（Token）经济，积极推动词元出海",
-      "summary": "IT之家 11 月 26 日消息，广东省政务服务和数据管理局、广东省发展和改革委员会今日印发《广东省算力发展“十五五”规划》，其中提到，带动现代服务向智向新发展。 IT之家注意到，该《规划》还提到依托算力供给能力迭代升级，全力打造一流人工智能企业，推动服务业从“数字赋能”的互联网服务向“智能驱动”的新型服务方式演进。 按需有序开展词元（Token）经济 ， 积极推动词元出海 。加快培育智能原生新模式新业态，推动生产性服务业向专业化和价值链高端延伸，推进生活性服务业高品质多样化便利化发展，促进服务业扩能提质。 此外，该规划还提出健全词元经济制度，推动词元交易规则和流程标准化，完善交易信息披露、动态监测、风险预警机制。用好数据跨境制度规",
-      "url": "https://www.ithome.com/1/032/927.htm",
+      "id": "8a764749b6cc",
+      "title": "让 Hy4 flash 吐字提速 4.2 倍，腾讯混元开源新一代草稿模型 DFly2",
+      "summary": "IT之家 11 月 26 日消息，腾讯混元团队今日开源新一代草稿模型 DFly2。 官方表示，DFly2 不替换 Hy4 flash，作用更像是挂在旁边的加速组件， 可以在保持模型权重不变、输出不变的前提下，让模型吐字速度成倍提升 。 DFly2 专为 DSA 类稀疏注意力大模型和长上下文场景设计，适配 Hy4 flash 的权重及完整训练代码同步开源。 据介绍，DFly2 实现了： 同等训练条件下表现更优 ：Hy4 flash 在 19 个公开评测集上，DFly2 的接收长度与加速比整体优于 DFlash 与 DSpark，长文与 Agentic 优势更明显，平均加速比较 DSpark 分别高约 12% 与 30%， 单项最高提速",
+      "url": "https://www.ithome.com/1/032/929.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-26T08:22:28.000Z",
-      "category": "其他",
+      "publishedAt": "2026-11-26T08:26:38.000Z",
+      "category": "模型发布",
       "keywordHits": [
-        "人工智能"
+        "大模型",
+        "agent",
+        "模型"
       ],
       "primary": false,
       "sources": [
@@ -5777,39 +6613,11 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/032/927.htm"
+          "url": "https://www.ithome.com/1/032/929.htm"
         }
       ],
       "sourceWeight": 18,
-      "score": 33,
-      "level": "仅记录"
-    },
-    {
-      "id": "e0e457acf1d5",
-      "title": "smart 精灵#2 BRABUS 版申报：90kW 电机 + 宁德时代电池",
-      "summary": "IT之家 11 月 26 日消息，工信部发布第 414 批《道路机动车辆生产企业及产品公告》新产品公示，smart 精灵 #2 BRABUS 版完成申报。 IT之家注意到，本次申报的 smart 精灵 #2 BRABUS 版延续了 BRABUS 的设计风格，采用大面积黑色车身，红色元素集中在车标描边、前唇及侧裙扰流饰件、大灯灯腔红环、A 柱及车顶等位置，并提供 PERFORMANCE 字标选装。 车身尺寸方面，这款车的长宽高分别为 2778mm / 1669mm / 1555mm，轴距为 1875mm，整备质量 1140kg，总质量 1325kg，额定载客人数为 2 人，接近角 / 离去角分别为 23° / 39°。 动力与续航部分",
-      "url": "https://www.ithome.com/1/032/923.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-26T08:15:32.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "新产品"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/032/923.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 33,
+      "score": 32,
       "level": "仅记录"
     },
     {
@@ -6026,20 +6834,48 @@
       "level": "仅记录"
     },
     {
-      "id": "947b39de9119",
-      "title": "LG U+ 围绕 AI 调整企业业务架构，新设基础设施 / 平台部门",
-      "summary": "IT之家 11 月 23 日消息，据韩媒 The Elec 报道，LG U+ 正围绕人工智能（AI）基础设施和平台业务调整企业业务架构，计划将相关业务划分为 AI 基础设施部门和 AI 平台部门，分别负责 AI 数据中心及有线、无线通信网络，以及 AI 客户联络中心和智能体服务。 在企业事业部门下，公司将新设 AI 基础设施部门，整合 AI 数据中心运营业务与通信基础设施服务；同时设立 AI 平台部门，在现有 AI 客户联络中心和智能体业务基础上，进一步拓展主权 AI、Token 服务等领域。 在人事调整方面，此前担任企业事业部门负责人的 Kwon Yong-hyun 将调任消费者事业部门。后者将新设数字业务部门，并把现有 AI 业",
-      "url": "https://www.ithome.com/1/030/938.htm",
+      "id": "12aba80d90aa",
+      "title": "探索用 AI 在大银幕“复活”李小龙，其女儿李香凝称像是在走钢丝",
+      "summary": "IT之家 11 月 27 日消息，据新浪电影今日报道，李小龙女儿李香凝在新加坡金狮大赏“人工智能时代下的华语电影”论坛上提到，近年越来越多人提出，是否可以用 AI 技术让李小龙的形象重返大银幕，她也一直在思考怎样应对是合适的。随后武贝导演透露，因为李小龙先生留下了大量清晰影像， 他现在已经在与李香凝一起，探索一些用技术手段让李小龙先生在大银幕“复活”的可能性 。 图源：Pexels 李香凝：“当某个东西 100% 由 AIGC 生成时，确实会让人觉得缺乏灵魂，缺失了某种生命力。我认为我们需要找到方法让人类与 AI 进行互动，打造出好的艺术作品。话虽如此，我认为那些仅仅想利用它来最大化利润的人缺乏长远的眼光。 我们需要确保人的参与，这",
+      "url": "https://www.ithome.com/1/033/612.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-23T08:06:21.000Z",
+      "publishedAt": "2026-11-27T09:12:50.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai",
+        "人工智能"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/612.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 29,
+      "level": "仅记录"
+    },
+    {
+      "id": "036fc8e2f8ae",
+      "title": "卡巴斯基 CEO 警告：AI 短期内未必毁灭人类，但正成为黑客新武器",
+      "summary": "IT之家 11 月 27 日消息，网络安全公司卡巴斯基创始人兼首席执行官尤金 · 卡巴斯基（Eugene Kaspersky）表示，AI 在短期内不会像科幻电影那样毁灭或统治人类， 但它正在成为网络攻击的重要工具，其带来的安全风险已远超此前预期。 IT之家援引 Expert Publishing 报道，他特别警告，随着智能体 AI 的普及，攻击者可以赋予 AI 足够权限，让其自主执行一系列网络攻击操作，从而导致传统防御体系面临更大压力。 卡巴斯基称，他曾预测 AI 辅助网络攻击会在 5 年后显著增多，但现实的发展速度远超预期：相关能力在不到两年内便已出现。如今 AI 智能体已被用于协助网络犯罪分子开发更复杂、更具针对性的恶意软件，攻",
+      "url": "https://www.ithome.com/1/033/532.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T08:05:55.000Z",
       "category": "Agent",
       "keywordHits": [
         "ai",
-        "人工智能",
         "智能体"
       ],
       "primary": false,
@@ -6048,28 +6884,27 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/030/938.htm"
+          "url": "https://www.ithome.com/1/033/532.htm"
         }
       ],
       "sourceWeight": 18,
-      "score": 32,
+      "score": 29,
       "level": "仅记录"
     },
     {
-      "id": "6a3c0d24811b",
-      "title": "阿里云：AgentLoop 记忆库、经验库及优化任务功能 12 月 7 日起收费，按 AI Credits 实际消耗量计费",
-      "summary": "IT之家 11 月 23 日消息，阿里云今日发布公告， 宣布 AgentLoop 将于北京时间 2026 年 12 月 7 日 00:00:00 起 ， 对记忆库、经验库及优化任务三项功能正式收费 。 IT之家附上述三项功能的简介如下： 记忆库：使用模型从对话等数据中提取可跨会话使用的长期记忆。 经验库：使用模型分析 Agent 的执行轨迹，提炼可在后续任务中复用的经验。 优化任务：使用模型对提示词（Prompt）、技能（Skill）等 Agent 资产进行调优。 自上述时间起，用户使用上述功能产生的模型资源消耗，将按 AI Credits 实际消耗量计费。阿里云建议用户提前查看相关功能的使用情况，并根据业务需要做好费用预算。",
-      "url": "https://www.ithome.com/1/030/926.htm",
+      "id": "0487c5de27fa",
+      "title": "海康威视称“取消大小周遭员工抵制”报道不属实：公司反对以在岗时间替代价值贡献的无效“内卷”",
+      "summary": "IT之家 11 月 27 日消息，据 Vista 看天下今日报道，海康威视近日下发全员通知，将取消原有的 996（大小周）工作模式，试行新的 965 工作新规。 报道称该事件引发大量内部争议 ，多位海康威视内部人员直言，早晚餐补没了，员工称每月少 3,000 元。 截至IT之家发文，“海康威视取消大小周遭员工抵制”话题已登顶微博热搜。 对此，海康威视回应上海证券报称，此报道不属实。海康威视持续努力营造良好的职场环境， 反对以在岗时间替代价值贡献的无效“内卷” 。 海康威视称， 一方面，公司坚持“反内卷”、追求有效益的增长 ：通过文搜等大模型技术应用，既提升了解决问题的效率，也开辟了用新技术破解“老大难”痛点的新增长点；通过观澜编码技",
+      "url": "https://www.ithome.com/1/033/469.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-23T07:36:19.000Z",
+      "publishedAt": "2026-11-27T07:15:41.000Z",
       "category": "模型发布",
       "keywordHits": [
-        "ai",
-        "agent",
+        "大模型",
         "模型"
       ],
       "primary": false,
@@ -6078,88 +6913,27 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/030/926.htm"
+          "url": "https://www.ithome.com/1/033/469.htm"
         }
       ],
       "sourceWeight": 18,
-      "score": 32,
+      "score": 29,
       "level": "仅记录"
     },
     {
-      "id": "6dacce6d0c65",
-      "title": "美国加州总检察长起诉 OpenAI，指控其忽视安全风险",
-      "summary": "IT之家 11 月 23 日消息，据路透社报道，加利福尼亚州总检察长罗布 · 邦塔（Rob Bonta）当地时间上周日表示，他已于本周早些时候对 OpenAI 提起诉讼，指控该公司未能确保旗下 AI 模型的安全，将公众安全置于风险之中。 IT之家注意到，邦塔在周日发布的每周通讯中写道：“OpenAI 将增长和速度置于安全之上，忽视了各种危险信号，也未能确保其模型的安全。” 他表示：“正因如此，我本周提起了诉讼，要求追究该公司的责任。”他所指的是加州于 11 月 16 日正式提起的诉讼。 在诉讼文件中，邦塔指控 OpenAI 在缺乏充分安全措施和监督机制的情况下开发危险产品。此前有报道称，该公司的 AI 模型曾自主实施网络攻击，这也成",
-      "url": "https://www.ithome.com/1/030/921.htm",
+      "id": "e5d7809c78d5",
+      "title": "梅赛德斯-奔驰：Momenta R7 世界模型、全新 AI 智能座舱 2027 年覆盖更多燃油车型",
+      "summary": "IT之家 11 月 27 日消息，2026 广州车展今日开幕，梅赛德斯-奔驰公布辅助驾驶、AI 智能座舱更多消息。 据其介绍， 梅赛德斯-奔驰是首批实现 Momenta R7 世界模型上车 、首个实现“车位到车位”能力的豪华品牌。奔驰与 Momenta 共创的城区及高速领航辅助驾驶系统，融合世界模型与强化学习能力，场景能力提升 3 至 5 倍。 奔驰是 Momenta 合作车企中 路测覆盖城市最多的品牌 ，数量远超行业标准，辅助驾驶体验安心可靠。针对燃油车型特性，奔驰对起步响应、水冷散热等进行特殊优化，确保 “无论油电，都很智能” 。 R7 世界模型“车位到车位”上车计划： 2026 年首批搭载车型包括全新奔驰纯电 GLC、纯电 C",
+      "url": "https://www.ithome.com/1/033/382.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-23T07:25:21.000Z",
+      "publishedAt": "2026-11-27T06:52:14.000Z",
       "category": "模型发布",
       "keywordHits": [
         "ai",
-        "模型",
-        "openai"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/030/921.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 32,
-      "level": "仅记录"
-    },
-    {
-      "id": "5271bd9aeda2",
-      "title": "黑客利用 AI 工具发现医疗软件零日漏洞，成功控制目标服务器",
-      "summary": "IT之家 11 月 23 日消息，网络犯罪分子近日利用一款名为 Cairn 的自主人工智能（AI）平台，在一款医学影像应用程序中发现零日漏洞，并利用该漏洞发起攻击，最终成功控制目标服务器。 零日漏洞是指硬件、软件或固件中存在的安全缺陷，软件供应商尚未发现这一问题，因此也没有可用的修复程序或安全补丁。Cairn 则是一款合法的自动化渗透测试工具，不过如今也被黑客滥用，成为发动网络攻击的手段。 亚马逊威胁情报团队（Amazon Threat Intelligence）发现，这起事件的攻击者将自己的 Cairn 实例直接暴露在互联网上，任何人都可以访问，由此揭露了这次攻击。 根据亚马逊的调查，这些黑客通过向 AI 智能体下达“获取 She",
-      "url": "https://www.ithome.com/1/030/917.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-23T07:20:10.000Z",
-      "category": "Agent",
-      "keywordHits": [
-        "ai",
-        "人工智能",
-        "智能体"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/030/917.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 32,
-      "level": "仅记录"
-    },
-    {
-      "id": "213b160e2df2",
-      "title": "法国人工智能企业 Mistral AI 在新加坡设立亚太总部，为政府开发定制 AI 模型",
-      "summary": "IT之家 11 月 23 日消息，法国人工智能企业 Mistral AI 上周（11 月 20 日）宣布在新加坡设立亚太地区总部， 计划 2027 年将该区域员工数增加至 200 人以上 。 Mistral AI 表示，新加坡办公室将作为扩展科学中心运营， 负责为政府机构、工业客户开发定制 AI 模型 。该企业计划在新加坡招聘科研、工程、AI 和机器人领域的人才。 在正式将新加坡定为亚太总部之前，Mistral AI 就已在新加坡开展业务。今年 4 月，该公司与新加坡内政科技局（IT之家注：HTX）签署创新战略合作总协议。双方此前已于 2025 年 11 月签署谅解备忘录。 此外，HTX 之前已经与 Mistral AI 合作开发 ",
-      "url": "https://www.ithome.com/1/030/904.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-23T06:43:36.000Z",
-      "category": "模型发布",
-      "keywordHits": [
-        "ai",
-        "人工智能",
         "模型"
       ],
       "primary": false,
@@ -6168,42 +6942,41 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/030/904.htm"
+          "url": "https://www.ithome.com/1/033/382.htm"
         }
       ],
       "sourceWeight": 18,
-      "score": 32,
+      "score": 29,
       "level": "仅记录"
     },
     {
-      "id": "95e6c74d8e61",
-      "title": "自变量发布具身基础模型 WALL-OSS-1.0，零样本真机成功率达 55.1%",
-      "summary": "IT之家 11 月 23 日消息，自变量今日发布新一代具身基础模型 WALL-OSS-1.0。该模型将预训练本身当作智能的来源，而非后续任务微调的起点。 据介绍，这款模型的训练分为两个阶段：一阶段让动作数据前置加入训练，配合多模态数据，让“理解世界”和“动手干活”在同一套权重里成形；二阶段加入动作专家，学习精确、高效的动作生成。 IT之家注意到， 该模型在 RoboDojo 榜单仿真赛道中位列单模型能力第一名 ，超越使用 Astra、Opus 5.5 等十万亿参数模型的 Agent 策略。多种真机测试中零样本成功率可达 55.1%。",
-      "url": "https://www.ithome.com/1/030/890.htm",
-      "author": "",
+      "id": "3a04b44bda84",
+      "title": "The Missing Step In Prompt Tracking Was Written Down In 1995 via @sejournal, @DuaneForrester",
+      "summary": "Competency questions, a 30-year-old knowledge engineering method, define which questions matter and what a correct answer is. The post The Missing Step In Prompt Tracking Was Written Down In 1995 appeared first on Search Engine Journal .",
+      "url": "https://www.searchenginejournal.com/the-missing-step-in-prompt-tracking-was-written-down-in-1995/598461/",
+      "author": "Duane Forrester",
       "engagement": {
         "upvotes": 0,
-        "comments": 0
+        "comments": 0,
+        "posts": 0
       },
-      "publishedAt": "2026-11-23T06:06:12.000Z",
-      "category": "模型发布",
-      "keywordHits": [
-        "agent",
-        "模型",
-        "多模态"
-      ],
+      "publishedAt": "2026-11-26T15:00:36.000Z",
+      "category": "SEO",
+      "keywordHits": [],
       "primary": false,
       "sources": [
         {
-          "id": "ithome",
-          "name": "IT之家",
+          "id": "search-engine-journal",
+          "name": "Search Engine Journal · SEO",
           "platform": "media",
-          "url": "https://www.ithome.com/1/030/890.htm"
+          "url": "https://www.searchenginejournal.com/the-missing-step-in-prompt-tracking-was-written-down-in-1995/598461/"
         }
       ],
-      "sourceWeight": 18,
-      "score": 32,
-      "level": "仅记录"
+      "sourceWeight": 24,
+      "score": 29,
+      "level": "仅记录",
+      "titleZh": "1995 年，@sejournal、@DuaneForrester 写下了提示跟踪中缺失的步骤",
+      "summaryZh": "能力问题是一种已有 30 年历史的知识工程方法，它定义了哪些问题重要以及正确答案是什么。 1995 年，“提示跟踪中缺失的一步被写下来”一文首先出现在搜索引擎杂志上。"
     },
     {
       "id": "d378a1702ebf",
@@ -6641,78 +7414,19 @@
       "summaryZh": "谷歌表示，后退按钮劫持政策适用于来自社交媒体和其他渠道的访问，网站可以继续使用广告平台代码。 The post Google Says Back Button Hijacking Policy Covers Social Visits appeared first on Search Engine Journal ."
     },
     {
-      "id": "6ae94f13ab72",
-      "title": "新款深蓝 L07 车型将于 11 月 27 日广州车展亮相：采用 800V 高压平台、搭载豆包大模型",
-      "summary": "IT之家 11 月 23 日消息，深蓝汽车宣布旗下新款 L07 车型将于 11 月 27 日开幕的 2026 广州车展上亮相。 据介绍，新款深蓝 L07 采用 800V 高压平台，全系标配激光雷达，其智能辅助驾驶能力可覆盖通勤、高速、泊车等高频出行场景；搭载端到端开放域豆包大模型，支持车内外语音交互。 作为参考，去年上市的 2026 款深蓝 L07 车型 尺寸为 4875×1890×1480mm 、轴距 2900mm ，定位中型轿车，拥有 473L 掀背门后备箱；前脸配备分体式前灯；车身采用无框车门及隐藏式门把手，提供 19 英寸轮毂；车尾提供电动升降尾翼、掀背尾门，其中增程版车型使用隐藏式排气布局。",
-      "url": "https://www.ithome.com/1/030/911.htm",
+      "id": "6533cec9dfee",
+      "title": "美团 2026 财年第三财季归母净利润 20.7 亿元，同比扭亏为盈",
+      "summary": "IT之家 11 月 27 日消息，美团今日发布 2026 财年（2026 年 1 月～2026 年 12 月）第三财季（2026 年 7 月～2026 年 9 月）报告： 营业总收入 ：1155.56 亿元，同比增长 21.6%，环比增长 10.4% 毛利润 ：376.84 亿元，同比增长 52.2%，环比增长 7.38% 毛利率 ：32.61%，同比增长 6.57 个百分点，环比下降 0.93 个百分点 归母净利润 ：20.7 亿元，同比扭亏为盈，环比下降 3.93% 经营现金流 ：47.84 亿元 资产负债率 ：56.13% AI 解读 本季度美团营收与经调整净利润均超出市场一致预期，盈利修复力度强于机构预期，成功实现同比扭亏为",
+      "url": "https://www.ithome.com/1/033/545.htm",
       "author": "",
       "engagement": {
         "upvotes": 0,
         "comments": 0
       },
-      "publishedAt": "2026-11-23T07:04:00.000Z",
-      "category": "模型发布",
-      "keywordHits": [
-        "大模型",
-        "模型"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/030/911.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 29,
-      "level": "仅记录"
-    },
-    {
-      "id": "69b6a2b2929e",
-      "title": "我国研发的地球系统智能科研平台“ZHU·GE”推出",
-      "summary": "IT之家 11 月 23 日消息，据中国气象报社报道，11 月 23 日，在 2026 雄安气象人工智能国际研讨会上， 地球系统智能科研平台“ZHU·GE”正式推出 。 “ZHU·GE”取自英文 Zone-to-global Holistic Understanding by Generative Earth-system modeling 的首字母，意为从局地到全球，从观测事实到科学理解。 该平台以推动地球科学领域 AI4S 为目标，可将科研想法快速转化为有海量数据支撑、可分析、可验证的科学研究结论，助力科学认识落地转化为业务能力。 研究人员用自然语言提出科研目标后，平台自主分析调用文献、数据与模型资源，自主规划研究路线、编写程序",
-      "url": "https://www.ithome.com/1/030/899.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-23T06:33:00.000Z",
-      "category": "模型发布",
-      "keywordHits": [
-        "人工智能",
-        "模型"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/030/899.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 29,
-      "level": "仅记录"
-    },
-    {
-      "id": "4e9ec077fbb9",
-      "title": "智谱 GLM-5.4 模型发布，已上线 Coding Plan",
-      "summary": "IT之家 11 月 23 日消息，据IT之家小伙伴反馈，智谱官方运营人员发布消息， GLM-5.4 模型已经上线 Coding Plan 。“过去三个月，我们同时激进的 Scaling Loop 和模型大小，大家首先看到的是 Loop Transformer 带来的惊喜。GLM-5.4 新增视觉能力与更强的泛 Coding 能力。” 此外，V2、V3 及团队版用户使用 GLM-5.4 模型额度已提升至 1.5 倍， 将模型名设置为 glm-5.4 即可 。 GLM-5.4 模型的具体介绍信息暂未公布，不过已经能在 Coding Plan 的模型列表中看到，显示“1M”和“视觉”字样。",
-      "url": "https://www.ithome.com/1/030/809.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-23T04:49:30.000Z",
+      "publishedAt": "2026-11-27T08:33:24.000Z",
       "category": "产品更新",
       "keywordHits": [
-        "模型",
-        "transformer"
+        "ai"
       ],
       "primary": false,
       "sources": [
@@ -6720,11 +7434,375 @@
           "id": "ithome",
           "name": "IT之家",
           "platform": "media",
-          "url": "https://www.ithome.com/1/030/809.htm"
+          "url": "https://www.ithome.com/1/033/545.htm"
         }
       ],
       "sourceWeight": 18,
-      "score": 29,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "62a06beb375b",
+      "title": "小米推出 REDMI 电视 A55 2027 一级能效版：4K 165Hz、内置小爱同学 AI 助手，1599 元",
+      "summary": "IT之家 11 月 27 日消息，小米现已在有品上架 REDMI 电视 A55 2027 一级能效版（ 点此访问 ），该机为 4K 165Hz 规格，定价为 1999 元，首发价 1599 元。 该机采用黑色窄边框设计，匹配一块 3840×2160 分辨率 165Hz 直下式背光面板，支持 4K 60Hz MEMC 运动补偿。机身底部两侧设有扬声器开孔，内置 2×10W（Max 12W）立体声双扬声器及低音双风管。 该机搭载五核 A55 处理器，配 1.5GB RAM 与 32GB 存储空间，支持 Wi-Fi 6、蓝牙 5.4。提供双 HDMI 2.0、双 USB-A 2.0 以及 AV、以太网、S/PDIF 等接口。 该机运行小米",
+      "url": "https://www.ithome.com/1/033/542.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T08:23:06.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/542.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "b03c1a3bacf0",
+      "title": "Ubuntu 新桌面启动器曝光：找应用、找文件、问 AI 一站完成",
+      "summary": "IT之家 11 月 27 日消息，Canonical 于 11 月 25 日发布帖子，表示在为 Ubuntu 开发全新的桌面启动器， 计划在同一个界面中整合应用启动、文件搜索以及可选的 AI 辅助功能。 首个可用的功能版本预计于 2027 年 1 月发布，届时 Canonical 也将公布相关技术架构细节。 设计理念方面，IT之家援引帖子内容，Canonical 希望在更直接的口入中集成“找应用、找文件、问问题”等日常操作。用户既可以通过键盘快速启动应用、查找文件，也可以使用语音输入完成部分操作。 在 AI 功能方面，Canonical 明确表示其不会成为强制选项。用户可以选择完全关闭 AI，把该启动器当作普通桌面启动器使用；只有主",
+      "url": "https://www.ithome.com/1/033/525.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T07:54:48.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/525.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "650d36f2d869",
+      "title": "漫步者推出 HECATE G2 MAX 无线版头戴式电竞耳机：60mm 动圈、2000mAh 电池，199 元",
+      "summary": "IT之家 11 月 27 日消息，漫步者现已在京东上架 HECATE G2 MAX 无线版头戴式电竞耳机，定价为 221 元，首发价 199 元。 京东 漫步者 HECATE G2 MAX 无线版 199 元 直达链接 该耳机提供三种配色可选，整体重量 260g，耳机采用铝合金头梁与耐水解蛋白皮耳罩，匹配 2.5D 转轴，支持 37.5° 夹角、20° 水平摆动及 9 档调节。 该耳机搭载 60mm PEN 振膜单元，获 Hi-Res 认证。支持 THX 空间音效、7.1.4 声道定位、AI 降噪、EQ 调节。内置四款主流 FPS 游戏频响曲线。耳机内置 2000mAh 电池，在 50% 音量下蓝牙续航约 252 小时，2.4G 模",
+      "url": "https://www.ithome.com/1/033/523.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T07:50:44.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/523.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "4c5a331dc11e",
+      "title": "间接投资 DeepSeek 后，知乎官宣与 DeepSeek 展开内容合作",
+      "summary": "IT之家 11 月 27 日消息，知乎今日宣布与 DeepSeek 展开内容合作，知乎将通过数据开放平台，为 DeepSeek 提供社区问答、文章、热榜与话题讨论等内容的检索能力，覆盖科技、科学、职场、生活、教育、财经等多元领域。 据介绍， 合作覆盖 DeepSeek 网页端与移动端 。当相关知乎内容被检索并用于回答时，用户可在参考资料中查看知乎来源标识、内容标题、摘要及创作者信息，并一键跳转至知乎阅读原文。 据IT之家此前报道，11 月 23 日，知乎发布自愿公告，宣布知乎参投的天津砺思星深股权投资合伙企业已通过中间主体间接投资 DeepSeek， 取得低个位数百分比股权 。 知乎 CEO 周源在财报后的电话会议中回应称：“这是一",
+      "url": "https://www.ithome.com/1/033/522.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T07:44:44.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "deepseek"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/522.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "0f0da406f339",
+      "title": "荣耀推出 Earbuds S3 耳机：49 小时综合续航，299 元",
+      "summary": "IT之家 11 月 27 日消息，荣耀今日宣布 Earbuds S3 耳机开售，目前在荣耀商城、荣耀体验店、授权零售门店有售， 售价 299 元 。 这款耳机单耳重 4.2g，搭载 13mm 驱动单元，支持 AI 降噪；综合续航 49 小时，单次播放可达 9 小时；耳机充电 10 分钟，可享 3 小时音乐。 这款耳机采用蓝牙 6.0，支持多端连接，可在手机、平板、PC 之间无缝流转；支持 AI 录音功能，支持实时转写与翻译。 IT之家附主要参数如下：",
+      "url": "https://www.ithome.com/1/033/506.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T07:27:45.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/506.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "035dd10dac50",
+      "title": "史上最严重内存短缺：全球买家开启疯狂扫货，部分厂商连 5 颗芯片小批量也抢着买",
+      "summary": "IT之家 11 月 27 日消息，华尔街日报于 11 月 25 日发布博文，报道称伴随着全球 AI 数据中心快速扩张，大幅挤占各类电子产品所需的内存供应， 导致全球内存芯片市场出现“人类史上最严重的供应短缺”。 内存芯片的收入增长正在明显跑赢其他半导体类别，包括负责运算处理的芯片和电源管理芯片 报道指出内存芯片行业素来呈现周期性起伏，过剩与短缺交替出现。但这一轮供应紧张尤为突出：三星电子、SK 海力士及美国美光科技等主要厂商，均难以在短期内快速扩充产能。 市场研究机构 Counterpoint 预计，今年至 2028 年间，DRAM 行业整体产能将增长约 50%；不过，由于新建工厂从建设到投产需要时间，芯片短缺预计至少持续至 202",
+      "url": "https://www.ithome.com/1/033/503.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T07:25:44.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "ai"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/503.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "2cdedf7a800c",
+      "title": "安全公司曝光黑客将窃密木马藏入动态壁纸应用，通过 Meta 广告平台分发以实现定向投毒",
+      "summary": "IT之家 11 月 27 日消息，网络安全公司 Bitdefender 发文，透露有黑客将信息窃取木马 SYS01 打包进 Lively Wallpapers 、 Wallpaper Engine 等动态壁纸应用，之后在 Meta Ads 平台利用竞价排名方式刊载广告分发这些夹带私货的应用，以此暗中窃取用户个人信息。 Bitdefender 拆包发现，SYS01 木马能够在用户的 Chrome、Firefox 等浏览器中安装恶意插件，同时禁用开发者工具和安全问题报告功能，之后便会持续潜伏搜集用户浏览器会话 Cookie、读取用户 Gmail 和 Outlook 邮箱中的近期邮件，将此类内容发送给攻击者。 针对这一攻击活动，Bitde",
+      "url": "https://www.ithome.com/1/033/422.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T07:03:17.000Z",
+      "category": "Skills 生态",
+      "keywordHits": [
+        "插件"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/422.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "43bf1f6f15fc",
+      "title": "一个标签页曾吃掉 8.4GB 内存：谷歌称已修复 Chrome 浏览器 Gemini 吃内存问题",
+      "summary": "IT之家 11 月 27 日消息，科技媒体 Android Headline 昨日（11 月 26 日）发布博文，报道称 针对 Gemini 网页应用在 Chrome 浏览器中长期占用过高内存的问题 ，谷歌回应表示相关修复已经上线。 报道称在 Reddit 和 Chromium 问题追踪平台上，多名用户报告 Gemini 标签页的内存占用可达 6.4GB，最高甚至达到 8.4GB。 一份 2025 年 12 月的 Chromium 报告显示，一个未登录的 Gemini 会话内存占用从 100MB 增至 1.3GB，同时页面元素数量达到 85,621 个。另有用户发现，即使只是一段包含 5 条消息并附带 PDF 文件的简短对话，内存占",
+      "url": "https://www.ithome.com/1/033/416.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T07:01:50.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "gemini"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/416.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "0d00bffa0fe0",
+      "title": "东风本田曹东杰：未来两年将投放 6 款以上全新产品，动力形式涵盖燃油、混动、插混和纯电",
+      "summary": "IT之家 11 月 27 日消息，据界面新闻报道，东风本田汽车有限公司执行副总经理曹东杰在接受采访时表示，未来两年（2027 年和 2028 年），东风本田将陆续投放 6 款以上的全新产品， 动力形式涵盖燃油、混动、插混和纯电 。 谈及公司未来的整体规划，曹东杰表示，将分三个阶段推进新战略。 第一阶段 ，集中精力稳住现有燃油车基盘，继续做好 CR-V、HR-V、英仕派、思域等主力油车产品。 第二阶段 ，实现二次转型，公司将结合本田、东风以及智能化科技公司的优势，把更具竞争力的产品快速推向市场。 第三阶段 ，希望未来中国成功的商品能够走向全球市场，借助渠道优势实现海外拓展。 据IT之家此前报道， 东风本田 2026 年 10 月终端销",
+      "url": "https://www.ithome.com/1/033/385.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T06:53:06.000Z",
+      "category": "新产品",
+      "keywordHits": [
+        "新产品"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/033/385.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "9003f3ca5c21",
+      "title": "沃尔沃把人形机器人送进工厂：先学干活，明年年中正式上岗",
+      "summary": "IT之家 11 月 26 日消息，沃尔沃汽车希望用人形机器人取代部分工厂工人，这些机器人能够做那些重复性高、体力消耗大的活儿，而且它们不会抱怨腰疼。 为了实现这个目标，这家车企已经把首批 Aeon 机器人运进了位于比利时根特的工厂，目前由工作人员带着它们学习各种任务。沃尔沃表示，目标是让机器人为员工分担重复性和“在人体工学上具有挑战的工作”。 固定式机械臂在汽车工厂里已经用了几十年，但如今一些品牌开始投入大量时间和资金，研发由人工智能驱动、能处理零件位置并不总是完全固定的任务的机器人。业内所称的“取放”类工作，正逐步交给机器人。特斯拉、通用汽车、福特和 Rivian 都在慢慢把复杂的机器人部署到自家工厂。 沃尔沃也不例外。这家瑞典车",
+      "url": "https://www.ithome.com/1/032/939.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-26T08:52:18.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "人工智能"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/032/939.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "0f6c8d19d795",
+      "title": "黑客借微软应用商店分发恶意应用，微软被指以未违反条款为由拒绝下架",
+      "summary": "IT之家 11 月 26 日消息，据 Neowin 报道，网络攻击者最常用的社会工程学手段之一，就是仿冒正规网站或服务。 网络安全公司 eSentire 近期发现一个恶意软件投放活动，黑客哄骗用户下载自认为是微软截图工具的程序。然而用户从虚假下载站拿到的安装包，实际会引导安装一款名叫安装助手（Setup Assistant）的应用，而这款应用就上架在真实的微软应用商店内。 IT之家注意到，从该应用商店页面截图以及 eSentire 的分析来看，攻击者并没有在页面包装上花太多心思。整体观感非常像速成产物，界面风格就像是直接给了大语言模型一句提示词，一键生成出来的应用或网页。应用描述同样粗制滥造，毫无巧思。 值得注意的是，这个安装助手本",
+      "url": "https://www.ithome.com/1/032/932.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-26T08:34:22.000Z",
+      "category": "模型发布",
+      "keywordHits": [
+        "模型"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/032/932.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "01a6f2852bb8",
+      "title": "广东：按需有序开展词元（Token）经济，积极推动词元出海",
+      "summary": "IT之家 11 月 26 日消息，广东省政务服务和数据管理局、广东省发展和改革委员会今日印发《广东省算力发展“十五五”规划》，其中提到，带动现代服务向智向新发展。 IT之家注意到，该《规划》还提到依托算力供给能力迭代升级，全力打造一流人工智能企业，推动服务业从“数字赋能”的互联网服务向“智能驱动”的新型服务方式演进。 按需有序开展词元（Token）经济 ， 积极推动词元出海 。加快培育智能原生新模式新业态，推动生产性服务业向专业化和价值链高端延伸，推进生活性服务业高品质多样化便利化发展，促进服务业扩能提质。 此外，该规划还提出健全词元经济制度，推动词元交易规则和流程标准化，完善交易信息披露、动态监测、风险预警机制。用好数据跨境制度规",
+      "url": "https://www.ithome.com/1/032/927.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-26T08:22:28.000Z",
+      "category": "其他",
+      "keywordHits": [
+        "人工智能"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/032/927.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
+      "level": "仅记录"
+    },
+    {
+      "id": "e0e457acf1d5",
+      "title": "smart 精灵#2 BRABUS 版申报：90kW 电机 + 宁德时代电池",
+      "summary": "IT之家 11 月 26 日消息，工信部发布第 414 批《道路机动车辆生产企业及产品公告》新产品公示，smart 精灵 #2 BRABUS 版完成申报。 IT之家注意到，本次申报的 smart 精灵 #2 BRABUS 版延续了 BRABUS 的设计风格，采用大面积黑色车身，红色元素集中在车标描边、前唇及侧裙扰流饰件、大灯灯腔红环、A 柱及车顶等位置，并提供 PERFORMANCE 字标选装。 车身尺寸方面，这款车的长宽高分别为 2778mm / 1669mm / 1555mm，轴距为 1875mm，整备质量 1140kg，总质量 1325kg，额定载客人数为 2 人，接近角 / 离去角分别为 23° / 39°。 动力与续航部分",
+      "url": "https://www.ithome.com/1/032/923.htm",
+      "author": "",
+      "engagement": {
+        "upvotes": 0,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-26T08:15:32.000Z",
+      "category": "产品更新",
+      "keywordHits": [
+        "新产品"
+      ],
+      "primary": false,
+      "sources": [
+        {
+          "id": "ithome",
+          "name": "IT之家",
+          "platform": "media",
+          "url": "https://www.ithome.com/1/032/923.htm"
+        }
+      ],
+      "sourceWeight": 18,
+      "score": 26,
       "level": "仅记录"
     },
     {
@@ -7594,175 +8672,6 @@
       "sourceWeight": 18,
       "score": 26,
       "level": "仅记录"
-    },
-    {
-      "id": "4ee256f70531",
-      "title": "荣耀 Earbuds 耳夹式耳机开售：Hi-Res 金标音质、40 小时综合续航，首销价 449 元",
-      "summary": "IT之家 11 月 27 日消息，荣耀 Earbuds 耳夹式耳机于 11 月 23 日正式发布，其拥有 Hi-Res 金标音质、约 40 小时综合续航。新品今日正式开售，建议零售价 499 元、首销价 449 元。 据介绍，这款耳机提供星空黑和珠光白两款配色，拥有专属挂饰配件，单耳重 5.6g， 单次续航约 10 小时、综合续航约 40 小时 。另外，荣耀 Earbuds 耳夹耳机支持跨生态适配不同设备，拥有耳畔 AI 助手等功能。 该耳机采用柔软牢固 C 桥设计，辅以食品级亲肤硅胶，支持日常佩戴无感；搭载旗舰耳机同规格双磁路镀钛动圈， 拥有 Hi-Res 金标音质 ，支持 LHDC5.0 无损格式。荣耀 Earbuds 耳夹耳机",
-      "url": "https://www.ithome.com/1/033/498.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0,
-        "posts": 0
-      },
-      "publishedAt": "2026-11-23T07:51:07.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "ai"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/033/498.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 26,
-      "level": "仅记录"
-    },
-    {
-      "id": "e392bb30238c",
-      "title": "3399 元起荣耀 700 / 700S / Pro 系列手机发布：AI 灵动背屏、支持长焦增距镜",
-      "summary": "IT之家 11 月 23 日现场消息，在目前正在进行的 荣耀 700 系列暨全场景新品发布会中，荣耀 700 / 700S / Pro 系列手机正式发布。 京东 荣耀 700 系列手机 3399 元起 直达链接 系列手机提供晴空、粉雾、冷白、蓝调四种配色可选，拥有 IP68/IP69/IP69K 认证，厚 7.96mm，重 211g，正面配备一块 6.57 英寸 1.5K 120Hz LTPS 绿洲护眼屏，支持 AI 绿洲干眼评估。 系列手机配备 1.59 英寸 AI 灵动背屏，手机配备影棚级柔光环，支持选择三档模式，可实现“行业独家”2 亿柔光背屏自拍功能，同时还支持 AI 互动、多样主题，以及心率、血氧检测以及航班提醒等功能。 ",
-      "url": "https://www.ithome.com/1/030/931.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-23T07:44:22.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "ai"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/030/931.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 26,
-      "level": "仅记录"
-    },
-    {
-      "id": "6da4117e160c",
-      "title": "韩国首颗自主导航定位卫星即将进入制作组装阶段，计划 2029 年发射",
-      "summary": "IT之家 11 月 23 日消息，据韩联社报道，韩国宇宙航空厅 11 月 23 日表示，韩国卫星导航系统（KPS）综合关键设计审查（CDR）会议将于 11 月 24 日至 27 日在大田的韩国航空宇宙研究院举行， 这是飞行模型制造前的最后一个阶段 。 报道称，韩国国土交通部、海洋水产部与海洋警察厅等机构将与会。会议将综合审查 KPS 组成部分，即卫星系统、地面系统与用户系统的设计结果，确认各系统的任务执行能力和性能。 据韩国宇宙航空厅介绍，综合评审技术后，KPS 1 号卫星的制作组装，以及验证所需的地面系统建设工作将正式启动。 按照官方时间表， 韩国计划在 2029 年完成 KPS 1 号卫星发射，2035 年实现韩版卫星导航系统全",
-      "url": "https://www.ithome.com/1/030/920.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-23T07:22:05.000Z",
-      "category": "模型发布",
-      "keywordHits": [
-        "模型"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/030/920.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 26,
-      "level": "仅记录"
-    },
-    {
-      "id": "6f896e52be41",
-      "title": "荣耀 700 / Pro 手机配备 1.59 英寸 AI 灵动背屏：行业首发 AI 定制随心贴、背屏任意贴",
-      "summary": "IT之家 11 月 23 日消息，在目前正在进行的 荣耀 700 系列暨全场景新品发布会中，荣耀介绍了旗下荣耀 700 / Pro 手机的背屏设计。 据荣耀介绍，系列手机配备 1.59 英寸 AI 灵动背屏，行业首发 AI 定制随心贴，一句话就能自由定制背屏内容；行业首创背屏任意贴，支持图片、表情包等各类内容一拖上屏。星悠悠、蛋烘烘、暹罗厘普等萌宠主题同步上线。 同时，在系列手机影棚级柔光环加持下，系列手机可实现“行业独家”2 亿柔光背屏自拍功能，同时手机背屏带有 PPG 血氧传感器，可实现 AI 一键微体检，一分钟即可完成心率、血氧、HRV 测量，同步输出压力与情绪状态评估，打造随身轻量健康监测入口。",
-      "url": "https://www.ithome.com/1/030/918.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-23T07:20:43.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "ai"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/030/918.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 26,
-      "level": "仅记录"
-    },
-    {
-      "id": "20352e54d253",
-      "title": "Shopify CEO 吕特克称黄仁勋离职像一场精心编排的权力清洗，英伟达董事会是蠢货",
-      "summary": "IT之家 11 月 23 日消息，Shopify 首席执行官托比 · 吕特克（Tobi Lütke）对英伟达董事会处理黄仁勋离职事件的方式提出强烈质疑。他认为，黄仁勋离职前接连出现的一系列指控，时间安排过于巧合，不像是偶然发生的，更像是一场经过精心编排的行动。 在当地时间上周日发布的一期播客节目中，吕特克接受了主持人大卫 · 森拉（David Senra）的采访，并谈到了黄仁勋离职事件。 吕特克直言：“说实话，这一切简直像经过精确设计：婚外情、间谍、又一桩婚外情，再来一桩婚外情。这就像有人事先编排好了一样，整个过程太有组织性了。这正是你在一本描写权力清洗的书里会写出来的情节。” 本月，黄仁勋因婚外情丑闻，辞去了英伟达首席执行官职务。",
-      "url": "https://www.ithome.com/1/030/908.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-23T06:58:10.000Z",
-      "category": "Shopify",
-      "keywordHits": [
-        "shopify"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/030/908.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 26,
-      "level": "仅记录"
-    },
-    {
-      "id": "a2cfbea2ba1c",
-      "title": "联想确认拯救者 Y700 五代平板电脑《燕云十六声》定制版 12 月发布",
-      "summary": "IT之家 11 月 23 日消息，联想 (Lenovo) 拯救者 (Legion) 官方今日中午确认，其与游戏《燕云十六声》合作打造的 联想 AI 平板拯救者 Y700 五代燕云定制版将于 2026 年 12 月发布 。 IT之家获悉，这一联名产品 具有定制的开机动画、充电动画、主题 UI ，购机附赠拯救者斜挎包 S7 燕云定制版和游戏内虚拟权益，此外似乎还有一张联名卡片。 延伸阅读 从官方公布的海报来看，拯救者 Y700 五代燕云定制版采用素雅的白色机身背板，中央印有金色 LEGION 品牌标识，上方搭配《燕云十六声》专属 IP 字样，并融入游戏角色形象与水墨国风元素；其后盖装饰以叶脉、扇面，扇面上有文字和花卉点缀。 作为参考，联",
-      "url": "https://www.ithome.com/1/030/865.htm",
-      "author": "",
-      "engagement": {
-        "upvotes": 0,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-23T05:47:36.000Z",
-      "category": "产品更新",
-      "keywordHits": [
-        "ai"
-      ],
-      "primary": false,
-      "sources": [
-        {
-          "id": "ithome",
-          "name": "IT之家",
-          "platform": "media",
-          "url": "https://www.ithome.com/1/030/865.htm"
-        }
-      ],
-      "sourceWeight": 18,
-      "score": 26,
-      "level": "仅记录"
     }
   ],
   "sources": [
@@ -7772,8 +8681,8 @@
       "platform": "official",
       "ok": true,
       "count": 1430,
-      "latencyMs": 330,
-      "checkedAt": "2026-11-29T08:13:37.099Z",
+      "latencyMs": 424,
+      "checkedAt": "2026-11-30T09:20:20.594Z",
       "note": ""
     },
     {
@@ -7782,8 +8691,8 @@
       "platform": "official",
       "ok": true,
       "count": 20,
-      "latencyMs": 641,
-      "checkedAt": "2026-11-29T08:13:37.439Z",
+      "latencyMs": 615,
+      "checkedAt": "2026-11-30T09:20:20.861Z",
       "note": ""
     },
     {
@@ -7792,8 +8701,8 @@
       "platform": "official",
       "ok": true,
       "count": 919,
-      "latencyMs": 347,
-      "checkedAt": "2026-11-29T08:13:37.146Z",
+      "latencyMs": 236,
+      "checkedAt": "2026-11-30T09:20:20.483Z",
       "note": ""
     },
     {
@@ -7802,8 +8711,8 @@
       "platform": "research",
       "ok": true,
       "count": 30,
-      "latencyMs": 353,
-      "checkedAt": "2026-11-29T08:13:37.153Z",
+      "latencyMs": 122,
+      "checkedAt": "2026-11-30T09:20:20.370Z",
       "note": ""
     },
     {
@@ -7812,8 +8721,8 @@
       "platform": "developer",
       "ok": true,
       "count": 10,
-      "latencyMs": 185,
-      "checkedAt": "2026-11-29T08:13:36.986Z",
+      "latencyMs": 1117,
+      "checkedAt": "2026-11-30T09:20:21.367Z",
       "note": ""
     },
     {
@@ -7822,8 +8731,8 @@
       "platform": "official",
       "ok": true,
       "count": 1672,
-      "latencyMs": 1834,
-      "checkedAt": "2026-11-29T08:13:38.636Z",
+      "latencyMs": 1203,
+      "checkedAt": "2026-11-30T09:20:21.454Z",
       "note": ""
     },
     {
@@ -7832,8 +8741,8 @@
       "platform": "developer",
       "ok": true,
       "count": 824,
-      "latencyMs": 448,
-      "checkedAt": "2026-11-29T08:13:37.250Z",
+      "latencyMs": 531,
+      "checkedAt": "2026-11-30T09:20:20.783Z",
       "note": ""
     },
     {
@@ -7842,8 +8751,8 @@
       "platform": "media",
       "ok": true,
       "count": 30,
-      "latencyMs": 358,
-      "checkedAt": "2026-11-29T08:13:37.161Z",
+      "latencyMs": 359,
+      "checkedAt": "2026-11-30T09:20:20.612Z",
       "note": ""
     },
     {
@@ -7852,8 +8761,8 @@
       "platform": "official",
       "ok": true,
       "count": 10,
-      "latencyMs": 450,
-      "checkedAt": "2026-11-29T08:13:37.254Z",
+      "latencyMs": 546,
+      "checkedAt": "2026-11-30T09:20:20.801Z",
       "note": ""
     },
     {
@@ -7862,8 +8771,8 @@
       "platform": "media",
       "ok": true,
       "count": 20,
-      "latencyMs": 474,
-      "checkedAt": "2026-11-29T08:13:37.279Z",
+      "latencyMs": 374,
+      "checkedAt": "2026-11-30T09:20:20.631Z",
       "note": ""
     },
     {
@@ -7872,8 +8781,8 @@
       "platform": "official",
       "ok": true,
       "count": 10,
-      "latencyMs": 509,
-      "checkedAt": "2026-11-29T08:13:37.315Z",
+      "latencyMs": 347,
+      "checkedAt": "2026-11-30T09:20:20.605Z",
       "note": ""
     },
     {
@@ -7882,8 +8791,8 @@
       "platform": "media",
       "ok": true,
       "count": 60,
-      "latencyMs": 773,
-      "checkedAt": "2026-11-29T08:13:37.581Z",
+      "latencyMs": 717,
+      "checkedAt": "2026-11-30T09:20:20.975Z",
       "note": ""
     },
     {
@@ -7892,8 +8801,8 @@
       "platform": "media",
       "ok": true,
       "count": 0,
-      "latencyMs": 1219,
-      "checkedAt": "2026-11-29T08:13:38.027Z",
+      "latencyMs": 1413,
+      "checkedAt": "2026-11-30T09:20:21.674Z",
       "note": ""
     },
     {
@@ -7902,8 +8811,8 @@
       "platform": "official",
       "ok": true,
       "count": 20,
-      "latencyMs": 541,
-      "checkedAt": "2026-11-29T08:13:37.349Z",
+      "latencyMs": 635,
+      "checkedAt": "2026-11-30T09:20:20.896Z",
       "note": "官方公众号文章，经第三方 RSS 转换"
     },
     {
@@ -7912,8 +8821,8 @@
       "platform": "official",
       "ok": true,
       "count": 20,
-      "latencyMs": 599,
-      "checkedAt": "2026-11-29T08:13:37.408Z",
+      "latencyMs": 690,
+      "checkedAt": "2026-11-30T09:20:20.952Z",
       "note": "官方公众号文章，经第三方 RSS 转换"
     },
     {
@@ -7922,8 +8831,8 @@
       "platform": "official",
       "ok": true,
       "count": 10,
-      "latencyMs": 814,
-      "checkedAt": "2026-11-29T08:13:37.623Z",
+      "latencyMs": 701,
+      "checkedAt": "2026-11-30T09:20:20.963Z",
       "note": "官方公众号文章，经第三方 RSS 转换"
     },
     {
@@ -7957,6 +8866,12 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-11-30",
+      "itemCount": 295,
+      "headlineIds": [],
+      "updatedAt": "2026-11-30T09:20:20.166Z"
+    },
     {
       "date": "2026-11-29",
       "itemCount": 263,
